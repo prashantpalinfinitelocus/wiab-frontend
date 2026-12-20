@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="460" height="380" viewBox="0 0 460 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse id="frost light" cx="230" cy="190" rx="230" ry="190" fill="url(#paint0_radial_0_9338)"/>
+<defs>
+<radialGradient id="paint0_radial_0_9338" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 190) scale(230 190)">
+<stop stop-color="white" stop-opacity="0.95"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

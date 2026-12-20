@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="81" height="55.5" viewBox="0 0 81 55.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M4.75 5.25H78.75V53.25H4.75V5.25Z" fill="#111111" stroke-width="4.5" stroke-linejoin="round" stroke="#111111"/>
+<path id="Vector_2" d="M2.25 2.25H76.25V50.25H2.25V2.25Z" fill="white" stroke-width="4.5" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_3" d="M73.25 2.25H5.25C3.59315 2.25 2.25 3.59315 2.25 5.25V47.25C2.25 48.9069 3.59315 50.25 5.25 50.25H73.25C74.9069 50.25 76.25 48.9069 76.25 47.25V5.25C76.25 3.59315 74.9069 2.25 73.25 2.25Z" fill="white" stroke-width="1.5" stroke="#111111"/>
+<path id="Vector_4" d="M25.2499 20.25H53.2499V41.25H25.2499V20.25Z" stroke-width="2.5" stroke="#EF3B2C"/>
+<g id="Vector_5">
+<path d="M6.2501 6.25001H24.2501Z" fill="black"/>
+<path d="M6.2501 6.25001H24.2501" stroke-width="2.5" stroke-linecap="round" stroke="#C8D2DC"/>
+</g>
+</g>
+</svg>

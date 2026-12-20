@@ -1,0 +1,2804 @@
+{
+	"/auth/avatar-badge.svg": {
+		"url": "/uploads/avatar_badge_fd02d74991.png",
+		"width": 12,
+		"height": 12
+	},
+	"/auth/avatar-placeholder.svg": {
+		"url": "/uploads/avatar_placeholder_4831499577.png",
+		"width": 61,
+		"height": 61
+	},
+	"/auth/close.svg": {
+		"url": "/uploads/close_d6e2386c61.png",
+		"width": 28,
+		"height": 28
+	},
+	"/auth/faces/face-1.svg": {
+		"url": "/uploads/face_1_22dd65f35c.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-10.svg": {
+		"url": "/uploads/face_10_e604209a20.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-11.svg": {
+		"url": "/uploads/face_11_61b53bfe00.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-12.svg": {
+		"url": "/uploads/face_12_c0e6f914ff.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-2.svg": {
+		"url": "/uploads/face_2_4ec5efd331.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-3.svg": {
+		"url": "/uploads/face_3_a36253293f.png",
+		"width": 37,
+		"height": 37
+	},
+	"/auth/faces/face-4.svg": {
+		"url": "/uploads/face_4_5645438486.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-5.svg": {
+		"url": "/uploads/face_5_cbd174926f.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-6.svg": {
+		"url": "/uploads/face_6_c3008d77e2.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-7.svg": {
+		"url": "/uploads/face_7_ab560e0eb0.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-8.svg": {
+		"url": "/uploads/face_8_5073130658.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/faces/face-9.svg": {
+		"url": "/uploads/face_9_799dadae1b.png",
+		"width": 35,
+		"height": 35
+	},
+	"/auth/fizz.webp": {
+		"url": "/uploads/fizz_a65d6f73e9.webp",
+		"width": 780,
+		"height": 1424
+	},
+	"/auth/logo/bottle.svg": {
+		"url": "/uploads/bottle_9f60d3843e.png",
+		"width": 68,
+		"height": 240
+	},
+	"/auth/logo/dot.svg": {
+		"url": "/uploads/dot_bb677d1333.png",
+		"width": 9,
+		"height": 9
+	},
+	"/auth/logo/icon-basketball.svg": {
+		"url": "/uploads/icon_basketball_adca1722d3.png",
+		"width": 10,
+		"height": 10
+	},
+	"/auth/logo/icon-music.svg": {
+		"url": "/uploads/icon_music_83b38c28e0.png",
+		"width": 19,
+		"height": 19
+	},
+	"/auth/logo/icon-sneaker.svg": {
+		"url": "/uploads/icon_sneaker_4dcc430de3.png",
+		"width": 10,
+		"height": 10
+	},
+	"/auth/logo/vector-1.svg": {
+		"url": "/uploads/vector_1_7b6546b4ff.png",
+		"width": 10,
+		"height": 13
+	},
+	"/auth/logo/vector-10.svg": {
+		"url": "/uploads/vector_10_364cb9f69a.png",
+		"width": 3,
+		"height": 5
+	},
+	"/auth/logo/vector-11.svg": {
+		"url": "/uploads/vector_11_068dbc26fb.png",
+		"width": 7,
+		"height": 13
+	},
+	"/auth/logo/vector-12.svg": {
+		"url": "/uploads/vector_12_461f45d745.png",
+		"width": 8,
+		"height": 13
+	},
+	"/auth/logo/vector-13.svg": {
+		"url": "/uploads/vector_13_cfd366685f.png",
+		"width": 7,
+		"height": 13
+	},
+	"/auth/logo/vector-14.svg": {
+		"url": "/uploads/vector_14_2bc9c9f177.png",
+		"width": 7,
+		"height": 9
+	},
+	"/auth/logo/vector-3.svg": {
+		"url": "/uploads/vector_3_51a976cdd9.png",
+		"width": 3,
+		"height": 13
+	},
+	"/auth/logo/vector-4.svg": {
+		"url": "/uploads/vector_4_124e2a5bb1.png",
+		"width": 14,
+		"height": 13
+	},
+	"/auth/logo/vector-5.svg": {
+		"url": "/uploads/vector_5_4363036802.png",
+		"width": 8,
+		"height": 13
+	},
+	"/auth/logo/vector-6.svg": {
+		"url": "/uploads/vector_6_40e52754de.png",
+		"width": 8,
+		"height": 13
+	},
+	"/auth/logo/vector-7.svg": {
+		"url": "/uploads/vector_7_3409ad6675.png",
+		"width": 8,
+		"height": 13
+	},
+	"/auth/logo/vector-8.svg": {
+		"url": "/uploads/vector_8_ebb5aaf34a.png",
+		"width": 10,
+		"height": 13
+	},
+	"/auth/logo/vector.svg": {
+		"url": "/uploads/vector_7cb6270e12.png",
+		"width": 8,
+		"height": 13
+	},
+	"/auth/plate-green.webp": {
+		"url": "/uploads/plate_green_f9497e4e1e.webp",
+		"width": 800,
+		"height": 800
+	},
+	"/auth/scrim-blue.webp": {
+		"url": "/uploads/scrim_blue_33bba7ce5e.webp",
+		"width": 1170,
+		"height": 2080
+	},
+	"/auth/title-expired.svg": {
+		"url": "/uploads/title_expired_df076bddc5.png",
+		"width": 181,
+		"height": 18
+	},
+	"/auth/title-login.svg": {
+		"url": "/uploads/title_login_98e14897f3.png",
+		"width": 71,
+		"height": 18
+	},
+	"/auth/title-otp.svg": {
+		"url": "/uploads/title_otp_c6f30a1a9f.png",
+		"width": 177,
+		"height": 18
+	},
+	"/auth/title-signup.svg": {
+		"url": "/uploads/title_signup_0d100071b4.png",
+		"width": 84,
+		"height": 18
+	},
+	"/auth/title-too-many.svg": {
+		"url": "/uploads/title_too_many_a2cf8e869a.png",
+		"width": 224,
+		"height": 18
+	},
+	"/chrome/band-condensation.webp": {
+		"url": "/uploads/band_condensation_f6aca13d71.webp",
+		"width": 1191,
+		"height": 600
+	},
+	"/chrome/fizz-big.svg": {
+		"url": "/uploads/fizz_big_14db35f1f3.png",
+		"width": 79,
+		"height": 79
+	},
+	"/chrome/fizz-small.svg": {
+		"url": "/uploads/fizz_small_a4078f7d0d.png",
+		"width": 36,
+		"height": 36
+	},
+	"/chrome/frost-bg.webp": {
+		"url": "/uploads/frost_bg_2e757eceb6.webp",
+		"width": 1170,
+		"height": 2080
+	},
+	"/chrome/frost-soft.webp": {
+		"url": "/uploads/frost_soft_00e1704874.webp",
+		"width": 184,
+		"height": 210
+	},
+	"/chrome/ice-cube.webp": {
+		"url": "/uploads/ice_cube_6ebffd0d85.webp",
+		"width": 336,
+		"height": 336
+	},
+	"/chrome/jiab-mascot.png": {
+		"url": "/uploads/jiab_mascot_63ba475120.png",
+		"width": 61,
+		"height": 98
+	},
+	"/chrome/n-1.png": {
+		"url": "/uploads/n_1_cb81fd22a7.png",
+		"width": 20,
+		"height": 42
+	},
+	"/chrome/n-2.png": {
+		"url": "/uploads/n_2_6b8cf53e7f.png",
+		"width": 32,
+		"height": 43
+	},
+	"/chrome/n-3.png": {
+		"url": "/uploads/n_3_5c5e1ab2b7.png",
+		"width": 32,
+		"height": 43
+	},
+	"/chrome/n-4.png": {
+		"url": "/uploads/n_4_8a5064a0ba.png",
+		"width": 34,
+		"height": 42
+	},
+	"/chrome/plate-condensation.webp": {
+		"url": "/uploads/plate_condensation_98a1326446.webp",
+		"width": 1100,
+		"height": 1100
+	},
+	"/chrome/sprite-logo-green.png": {
+		"url": "/uploads/sprite_logo_green_0933b24f40.png",
+		"width": 214,
+		"height": 92
+	},
+	"/chrome/sprite-logo-white.png": {
+		"url": "/uploads/sprite_logo_white_c7fe9bcfd8.png",
+		"width": 237,
+		"height": 100
+	},
+	"/chrome/t-contact-us.png": {
+		"url": "/uploads/t_contact_us_b5476cd289.png",
+		"width": 507,
+		"height": 72
+	},
+	"/chrome/t-faqs.png": {
+		"url": "/uploads/t_faqs_6124b8d4e7.png",
+		"width": 201,
+		"height": 85
+	},
+	"/chrome/t-how-it-works.png": {
+		"url": "/uploads/t_how_it_works_d5e4b2560c.png",
+		"width": 509,
+		"height": 72
+	},
+	"/chrome/t-log-in-explore.png": {
+		"url": "/uploads/t_log_in_explore_8c85b7b95c.png",
+		"width": 665,
+		"height": 57
+	},
+	"/chrome/t-log-out.png": {
+		"url": "/uploads/t_log_out_3915cec63d.png",
+		"width": 411,
+		"height": 72
+	},
+	"/chrome/t-nothing-new.png": {
+		"url": "/uploads/t_nothing_new_8a8b6c4423.png",
+		"width": 472,
+		"height": 68
+	},
+	"/chrome/t-notifications.png": {
+		"url": "/uploads/t_notifications_3abf49c49a.png",
+		"width": 508,
+		"height": 72
+	},
+	"/chrome/t-privacy.png": {
+		"url": "/uploads/t_privacy_9e54bd5269.png",
+		"width": 560,
+		"height": 90
+	},
+	"/chrome/t-terms.png": {
+		"url": "/uploads/t_terms_a8793f24e9.png",
+		"width": 757,
+		"height": 72
+	},
+	"/claim/h-claim-reward.png": {
+		"url": "/uploads/h_claim_reward_56512b59a4.png",
+		"width": 714,
+		"height": 90
+	},
+	"/claim/h-claimed-lolla.png": {
+		"url": "/uploads/h_claimed_lolla_baece038e7.png",
+		"width": 817,
+		"height": 288
+	},
+	"/claim/h-congrats-again.png": {
+		"url": "/uploads/h_congrats_again_c6132c2806.png",
+		"width": 800,
+		"height": 180
+	},
+	"/claim/h-reward-forfeited.png": {
+		"url": "/uploads/h_reward_forfeited_9e340a0abd.png",
+		"width": 838,
+		"height": 72
+	},
+	"/claim/h-share-win.png": {
+		"url": "/uploads/h_share_win_2d4bf7983d.png",
+		"width": 628,
+		"height": 63
+	},
+	"/dialog/404.png": {
+		"url": "/uploads/404_cf992ed8f3.png",
+		"width": 746,
+		"height": 112
+	},
+	"/dialog/frost.webp": {
+		"url": "/uploads/frost_4f28384beb.webp",
+		"width": 684,
+		"height": 686
+	},
+	"/dialog/game.png": {
+		"url": "/uploads/game_251db659d4.png",
+		"width": 817,
+		"height": 90
+	},
+	"/dialog/logout.png": {
+		"url": "/uploads/logout_ac94394ca0.png",
+		"width": 435,
+		"height": 113
+	},
+	"/dialog/offline.png": {
+		"url": "/uploads/offline_9b23efbdd8.png",
+		"width": 629,
+		"height": 90
+	},
+	"/game/audio/bed.mp3": {
+		"url": "/uploads/bed_d1326a7a99.mp3"
+	},
+	"/game/audio/tracks/dnb.m4a": {
+		"url": "/uploads/dnb_3d9fe9ec6d.m4a"
+	},
+	"/game/audio/tracks/energy.m4a": {
+		"url": "/uploads/energy_2e205a0298.m4a"
+	},
+	"/game/audio/tracks/hiphop.m4a": {
+		"url": "/uploads/hiphop_4a4dbde719.m4a"
+	},
+	"/game/audio/tracks/indie_rock.m4a": {
+		"url": "/uploads/indie_rock_580307fedf.m4a"
+	},
+	"/game/audio/tracks/intro.m4a": {
+		"url": "/uploads/intro_9b255ebb60.m4a"
+	},
+	"/game/audio/tracks/rap_beat.m4a": {
+		"url": "/uploads/rap_beat_d7ff80fa39.m4a"
+	},
+	"/game/audio/tracks/sinner_man.m4a": {
+		"url": "/uploads/sinner_man_86d2590c02.m4a"
+	},
+	"/game/bubble-blob.png": {
+		"url": "/uploads/bubble_blob_6632235ac5.png",
+		"width": 341,
+		"height": 341
+	},
+	"/game/bubble-flower.png": {
+		"url": "/uploads/bubble_flower_f54ffb79b0.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/bubble-ice_cube.png": {
+		"url": "/uploads/bubble_ice_cube_89ed106c33.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/bubble-lemon_slice.png": {
+		"url": "/uploads/bubble_lemon_slice_639333bd28.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/bubble-lemon.png": {
+		"url": "/uploads/bubble_lemon_8b7c3507b8.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/bubble-lime.png": {
+		"url": "/uploads/bubble_lime_46372acff8.png",
+		"width": 341,
+		"height": 341
+	},
+	"/game/bubble-lolla_can.png": {
+		"url": "/uploads/bubble_lolla_can_16174a321a.png",
+		"width": 356,
+		"height": 356
+	},
+	"/game/bubble-person.png": {
+		"url": "/uploads/bubble_person_e5b9a2f80d.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/bubble-skull.png": {
+		"url": "/uploads/bubble_skull_c9ecad4c8e.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/bubble-spiral.png": {
+		"url": "/uploads/bubble_spiral_4f38ad267f.png",
+		"width": 341,
+		"height": 341
+	},
+	"/game/bubble-sprite_bottle.png": {
+		"url": "/uploads/bubble_sprite_bottle_899932eeb3.png",
+		"width": 341,
+		"height": 341
+	},
+	"/game/bubble-sprite_logo.png": {
+		"url": "/uploads/bubble_sprite_logo_d9d03a5fe7.png",
+		"width": 341,
+		"height": 341
+	},
+	"/game/bubble-squiggle.png": {
+		"url": "/uploads/bubble_squiggle_aa1031ce6e.png",
+		"width": 341,
+		"height": 341
+	},
+	"/game/bubble-sun.png": {
+		"url": "/uploads/bubble_sun_3e4ad0599f.png",
+		"width": 305,
+		"height": 305
+	},
+	"/game/burst-rays.png": {
+		"url": "/uploads/burst_rays_c4a303a609.png",
+		"width": 1419,
+		"height": 1440
+	},
+	"/game/confetti-flower.webp": {
+		"url": "/uploads/confetti_flower_6d6fd0c0d6.webp",
+		"width": 66,
+		"height": 66
+	},
+	"/game/confetti-lemon.webp": {
+		"url": "/uploads/confetti_lemon_c5992687d4.webp",
+		"width": 64,
+		"height": 64
+	},
+	"/game/droplets.png": {
+		"url": "/uploads/droplets_a376ae1a5f.png",
+		"width": 791,
+		"height": 1731
+	},
+	"/game/how-to/ice.webp": {
+		"url": "/uploads/ice_f22cf7705d.webp",
+		"width": 278,
+		"height": 284
+	},
+	"/game/how-to/skull.webp": {
+		"url": "/uploads/skull_a398441c80.webp",
+		"width": 278,
+		"height": 284
+	},
+	"/game/how-to/title.webp": {
+		"url": "/uploads/title_632d1d46ee.webp",
+		"width": 626,
+		"height": 160
+	},
+	"/game/ice-back-1.png": {
+		"url": "/uploads/ice_back_1_b75c3447eb.png",
+		"width": 857,
+		"height": 549
+	},
+	"/game/ice-back-2.png": {
+		"url": "/uploads/ice_back_2_4a3a54f877.png",
+		"width": 857,
+		"height": 549
+	},
+	"/game/ice-bolt.png": {
+		"url": "/uploads/ice_bolt_b6282a1afb.png",
+		"width": 493,
+		"height": 705
+	},
+	"/game/ice-cube.png": {
+		"url": "/uploads/ice_cube_79f3b577b5.png",
+		"width": 267,
+		"height": 267
+	},
+	"/game/ice-left.webp": {
+		"url": "/uploads/ice_left_77be99ce58.webp",
+		"width": 300,
+		"height": 300
+	},
+	"/game/ice-mid.webp": {
+		"url": "/uploads/ice_mid_12f1d4e09b.webp",
+		"width": 320,
+		"height": 320
+	},
+	"/game/ice-right.webp": {
+		"url": "/uploads/ice_right_8d1c222e03.webp",
+		"width": 300,
+		"height": 300
+	},
+	"/game/ice-star-empty.png": {
+		"url": "/uploads/ice_star_empty_0272acb340.png",
+		"width": 300,
+		"height": 300
+	},
+	"/game/ice-star.png": {
+		"url": "/uploads/ice_star_daecdd5896.png",
+		"width": 320,
+		"height": 320
+	},
+	"/game/ice-top.png": {
+		"url": "/uploads/ice_top_0eaa9b5d5e.png",
+		"width": 857,
+		"height": 549
+	},
+	"/game/note-ice.webp": {
+		"url": "/uploads/note_ice_cffd8d9bed.webp",
+		"width": 60,
+		"height": 84
+	},
+	"/game/pause-icon.webp": {
+		"url": "/uploads/pause_icon_3b6e742171.webp",
+		"width": 450,
+		"height": 450
+	},
+	"/game/ribbon-nice-run.webp": {
+		"url": "/uploads/ribbon_nice_run_b14d329cb7.webp",
+		"width": 909,
+		"height": 298
+	},
+	"/game/ribbon-paused.webp": {
+		"url": "/uploads/ribbon_paused_aa3bc6a909.webp",
+		"width": 703,
+		"height": 268
+	},
+	"/game/rule-strip.webp": {
+		"url": "/uploads/rule_strip_3c12a25fd6.webp",
+		"width": 706,
+		"height": 192
+	},
+	"/game/sticker-blob.png": {
+		"url": "/uploads/sticker_blob_5d1012acd2.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-flower.png": {
+		"url": "/uploads/sticker_flower_2b8f45683d.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-ice_cube.png": {
+		"url": "/uploads/sticker_ice_cube_d1d468f381.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-person.png": {
+		"url": "/uploads/sticker_person_fd82d2f38e.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-skull.png": {
+		"url": "/uploads/sticker_skull_436177aaa7.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-spiral.png": {
+		"url": "/uploads/sticker_spiral_a271061e5d.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-squiggle.png": {
+		"url": "/uploads/sticker_squiggle_4952b5a099.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/sticker-sun.png": {
+		"url": "/uploads/sticker_sun_308727f4f3.png",
+		"width": 216,
+		"height": 216
+	},
+	"/game/title-fresh.png": {
+		"url": "/uploads/title_fresh_d591629f19.png",
+		"width": 595,
+		"height": 150
+	},
+	"/game/title-sparkles.png": {
+		"url": "/uploads/title_sparkles_71826445ec.png",
+		"width": 743,
+		"height": 221
+	},
+	"/game/title-tap.png": {
+		"url": "/uploads/title_tap_3d70ff1a7a.png",
+		"width": 421,
+		"height": 296
+	},
+	"/home/banners/joke-in-a-bottle.webp": {
+		"url": "/uploads/joke_in_a_bottle_9a0929fb38.webp",
+		"width": 1059,
+		"height": 423
+	},
+	"/home/card-lolla-logo.png": {
+		"url": "/uploads/card_lolla_logo_95d5e87385.png",
+		"width": 88,
+		"height": 88
+	},
+	"/home/card-sprite-logo.png": {
+		"url": "/uploads/card_sprite_logo_0f41c9d928.png",
+		"width": 1024,
+		"height": 418
+	},
+	"/home/fresh/background.svg": {
+		"url": "/uploads/background_a15e518e28.png",
+		"width": 390,
+		"height": 332
+	},
+	"/home/fresh/bolt-guitar/guitar-body.svg": {
+		"url": "/uploads/guitar_body_ea482db3d5.png",
+		"width": 31,
+		"height": 37
+	},
+	"/home/fresh/bolt-guitar/guitar-hardware.svg": {
+		"url": "/uploads/guitar_hardware_41aeb5ded7.png",
+		"width": 28,
+		"height": 42
+	},
+	"/home/fresh/bolt-guitar/guitar-neck.svg": {
+		"url": "/uploads/guitar_neck_18c386c448.png",
+		"width": 21,
+		"height": 27
+	},
+	"/home/fresh/bolt-guitar/headstock.svg": {
+		"url": "/uploads/headstock_f1eaa212b6.png",
+		"width": 12,
+		"height": 14
+	},
+	"/home/fresh/bolt-guitar/motion-marks.svg": {
+		"url": "/uploads/motion_marks_5b74ff728b.png",
+		"width": 51,
+		"height": 48
+	},
+	"/home/fresh/crayon-pink-halftone.png": {
+		"url": "/uploads/crayon_pink_halftone_7df73b4b7e.png",
+		"width": 648,
+		"height": 648
+	},
+	"/home/fresh/crayon-sky-zigzag.png": {
+		"url": "/uploads/crayon_sky_zigzag_85a346fb24.png",
+		"width": 448,
+		"height": 1168
+	},
+	"/home/fresh/torn-edge.svg": {
+		"url": "/uploads/torn_edge_23ad29d44a.png",
+		"width": 390,
+		"height": 9
+	},
+	"/home/frost-1.svg": {
+		"url": "/uploads/frost_1_8d3f6b1e3c.png",
+		"width": 460,
+		"height": 380
+	},
+	"/home/frost-2.svg": {
+		"url": "/uploads/frost_2_cdca5d93f6.png",
+		"width": 300,
+		"height": 260
+	},
+	"/home/frost-3.svg": {
+		"url": "/uploads/frost_3_bf8b1fb38b.png",
+		"width": 260,
+		"height": 220
+	},
+	"/home/groovy-flower/big-grin.svg": {
+		"url": "/uploads/big_grin_ab8224e5f3.png",
+		"width": 13,
+		"height": 6
+	},
+	"/home/groovy-flower/happy-eyes.svg": {
+		"url": "/uploads/happy_eyes_fbe0660a14.png",
+		"width": 10,
+		"height": 5
+	},
+	"/home/groovy-flower/melting-face.svg": {
+		"url": "/uploads/melting_face_04f4b347df.png",
+		"width": 17,
+		"height": 21
+	},
+	"/home/groovy-flower/petal-highlights.svg": {
+		"url": "/uploads/petal_highlights_3d0dbeac31.png",
+		"width": 26,
+		"height": 21
+	},
+	"/home/groovy-flower/six-petals.svg": {
+		"url": "/uploads/six_petals_231bfa7230.png",
+		"width": 32,
+		"height": 33
+	},
+	"/home/groovy-flower/sticker-border.svg": {
+		"url": "/uploads/sticker_border_0e4bfa3be6.png",
+		"width": 34,
+		"height": 36
+	},
+	"/home/icon-fashion.svg": {
+		"url": "/uploads/icon_fashion_4f4dcbcc3c.png",
+		"width": 24,
+		"height": 24
+	},
+	"/home/icon-music.svg": {
+		"url": "/uploads/icon_music_02444b48b2.png",
+		"width": 24,
+		"height": 24
+	},
+	"/home/icon-sports.svg": {
+		"url": "/uploads/icon_sports_fd056a20f5.png",
+		"width": 14,
+		"height": 14
+	},
+	"/home/illustration-fashion.svg": {
+		"url": "/uploads/illustration_fashion_63defa6395.png",
+		"width": 176,
+		"height": 180
+	},
+	"/home/lemon.png": {
+		"url": "/uploads/lemon_84382e50ae.png",
+		"width": 633,
+		"height": 658
+	},
+	"/home/music/clip-group.svg": {
+		"url": "/uploads/clip_group_8f846cd71a.png",
+		"width": 45,
+		"height": 45
+	},
+	"/home/music/group-1.svg": {
+		"url": "/uploads/group_1_bb90a90917.png",
+		"width": 155,
+		"height": 141
+	},
+	"/home/music/group-2.svg": {
+		"url": "/uploads/group_2_70812779e5.png",
+		"width": 108,
+		"height": 58
+	},
+	"/home/music/group-3.svg": {
+		"url": "/uploads/group_3_b482dafb43.png",
+		"width": 71,
+		"height": 72
+	},
+	"/home/music/group-4.svg": {
+		"url": "/uploads/group_4_1beafcdac4.png",
+		"width": 68,
+		"height": 19
+	},
+	"/home/music/group-5.svg": {
+		"url": "/uploads/group_5_64d088bba6.png",
+		"width": 59,
+		"height": 145
+	},
+	"/home/music/group-6.svg": {
+		"url": "/uploads/group_6_1bb3479253.png",
+		"width": 14,
+		"height": 22
+	},
+	"/home/music/group-7.svg": {
+		"url": "/uploads/group_7_bb9b8b3a40.png",
+		"width": 31,
+		"height": 11
+	},
+	"/home/music/group-8.svg": {
+		"url": "/uploads/group_8_ce96afa04f.png",
+		"width": 28,
+		"height": 9
+	},
+	"/home/music/sprite-can.png": {
+		"url": "/uploads/sprite_can_5113a1587d.png",
+		"width": 540,
+		"height": 540
+	},
+	"/home/music/vector-1.svg": {
+		"url": "/uploads/vector_1_77e0e63be0.png",
+		"width": 67,
+		"height": 67
+	},
+	"/home/music/vector-2.svg": {
+		"url": "/uploads/vector_2_7f05ad7027.png",
+		"width": 57,
+		"height": 57
+	},
+	"/home/music/vector-3.svg": {
+		"url": "/uploads/vector_3_313b7addcf.png",
+		"width": 48,
+		"height": 48
+	},
+	"/home/music/vector-4.svg": {
+		"url": "/uploads/vector_4_6dcfc4b889.png",
+		"width": 18,
+		"height": 17
+	},
+	"/home/music/vector-5.svg": {
+		"url": "/uploads/vector_5_429f5351d8.png",
+		"width": 13,
+		"height": 12
+	},
+	"/home/music/vector-6.svg": {
+		"url": "/uploads/vector_6_4e86c3e3f9.png",
+		"width": 5,
+		"height": 5
+	},
+	"/home/music/vector-7.svg": {
+		"url": "/uploads/vector_7_6d346e1a0c.png",
+		"width": 14,
+		"height": 14
+	},
+	"/home/music/vector-8.svg": {
+		"url": "/uploads/vector_8_f12fd1b4d4.png",
+		"width": 9,
+		"height": 9
+	},
+	"/home/rock-on/hand.svg": {
+		"url": "/uploads/hand_0850060625.png",
+		"width": 35,
+		"height": 53
+	},
+	"/home/rock-on/tails.svg": {
+		"url": "/uploads/tails_935361f24b.png",
+		"width": 10,
+		"height": 10
+	},
+	"/home/rock-on/wristband.svg": {
+		"url": "/uploads/wristband_58b328b61d.png",
+		"width": 22,
+		"height": 10
+	},
+	"/home/scene-fashion/studio.svg": {
+		"url": "/uploads/studio_d4d1531c45.png",
+		"width": 390,
+		"height": 670
+	},
+	"/home/scene-music/chunky-star.svg": {
+		"url": "/uploads/chunky_star_a245cb85d5.png",
+		"width": 41,
+		"height": 42
+	},
+	"/home/scene-music/headphones.svg": {
+		"url": "/uploads/headphones_cbc7f65920.png",
+		"width": 66,
+		"height": 61
+	},
+	"/home/scene-music/mixtape.svg": {
+		"url": "/uploads/mixtape_a21b1c86a2.png",
+		"width": 62,
+		"height": 41
+	},
+	"/home/scene-sports/arena.svg": {
+		"url": "/uploads/arena_3b37b7235c.png",
+		"width": 390,
+		"height": 809
+	},
+	"/home/scene-sports/chunky-star.svg": {
+		"url": "/uploads/chunky_star_fa85728c97.png",
+		"width": 70,
+		"height": 70
+	},
+	"/home/scene-sports/loop-squiggle.svg": {
+		"url": "/uploads/loop_squiggle_d6b6ffa14d.png",
+		"width": 140,
+		"height": 65
+	},
+	"/home/scene-sports/neon-zigzag.svg": {
+		"url": "/uploads/neon_zigzag_b8384ad0b4.png",
+		"width": 150,
+		"height": 94
+	},
+	"/home/scene-sports/snow/snow-01.svg": {
+		"url": "/uploads/snow_01_f67bf9fd15.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-02.svg": {
+		"url": "/uploads/snow_02_52c544ffc1.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-03.svg": {
+		"url": "/uploads/snow_03_f626a1daa9.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-04.svg": {
+		"url": "/uploads/snow_04_ee6d23a79b.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-05.svg": {
+		"url": "/uploads/snow_05_4c5a069eec.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-06.svg": {
+		"url": "/uploads/snow_06_7929e0024b.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-07.svg": {
+		"url": "/uploads/snow_07_e8c161a0a7.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-08.svg": {
+		"url": "/uploads/snow_08_0778659f12.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-09.svg": {
+		"url": "/uploads/snow_09_d768b6e0af.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-10.svg": {
+		"url": "/uploads/snow_10_276085f51b.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-11.svg": {
+		"url": "/uploads/snow_11_25f3724be6.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-12.svg": {
+		"url": "/uploads/snow_12_b0f7846c7f.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-13.svg": {
+		"url": "/uploads/snow_13_5590123c9a.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-14.svg": {
+		"url": "/uploads/snow_14_7f48663c3b.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-15.svg": {
+		"url": "/uploads/snow_15_f65be25404.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-16.svg": {
+		"url": "/uploads/snow_16_350b5738c5.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-17.svg": {
+		"url": "/uploads/snow_17_c3abb53849.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-18.svg": {
+		"url": "/uploads/snow_18_47c1c99828.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-19.svg": {
+		"url": "/uploads/snow_19_a99fc4d215.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-20.svg": {
+		"url": "/uploads/snow_20_75e4012adc.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-21.svg": {
+		"url": "/uploads/snow_21_c08f647d7d.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-22.svg": {
+		"url": "/uploads/snow_22_0bff3ca774.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-23.svg": {
+		"url": "/uploads/snow_23_79e2f405ac.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-24.svg": {
+		"url": "/uploads/snow_24_b62f740f43.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-25.svg": {
+		"url": "/uploads/snow_25_9511d936db.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-26.svg": {
+		"url": "/uploads/snow_26_8537e59cd4.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-27.svg": {
+		"url": "/uploads/snow_27_aa5c10c5c8.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-28.svg": {
+		"url": "/uploads/snow_28_95fb2e3d49.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-29.svg": {
+		"url": "/uploads/snow_29_ae39c168ff.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-30.svg": {
+		"url": "/uploads/snow_30_3fd2fb3d20.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-31.svg": {
+		"url": "/uploads/snow_31_27923ce8b7.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-32.svg": {
+		"url": "/uploads/snow_32_4d832d5339.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-33.svg": {
+		"url": "/uploads/snow_33_d7baebbaff.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-34.svg": {
+		"url": "/uploads/snow_34_c6dd9ae161.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-35.svg": {
+		"url": "/uploads/snow_35_c47718c6cc.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-36.svg": {
+		"url": "/uploads/snow_36_749f09d7c0.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-37.svg": {
+		"url": "/uploads/snow_37_d7de5035f8.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-38.svg": {
+		"url": "/uploads/snow_38_4ea0168e50.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-39.svg": {
+		"url": "/uploads/snow_39_08e84bd68c.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-40.svg": {
+		"url": "/uploads/snow_40_b37fdb0759.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-41.svg": {
+		"url": "/uploads/snow_41_d30977284c.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-42.svg": {
+		"url": "/uploads/snow_42_42fdac973e.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-43.svg": {
+		"url": "/uploads/snow_43_021f476dde.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-44.svg": {
+		"url": "/uploads/snow_44_2f8842cfbf.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-45.svg": {
+		"url": "/uploads/snow_45_e669a4abba.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-46.svg": {
+		"url": "/uploads/snow_46_514b78295f.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-47.svg": {
+		"url": "/uploads/snow_47_217c1c1062.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-48.svg": {
+		"url": "/uploads/snow_48_e31c75d0ba.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-49.svg": {
+		"url": "/uploads/snow_49_bb3a5ba6c7.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-50.svg": {
+		"url": "/uploads/snow_50_b4b42b882d.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-51.svg": {
+		"url": "/uploads/snow_51_30f26cc543.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-52.svg": {
+		"url": "/uploads/snow_52_d289ec65b9.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-53.svg": {
+		"url": "/uploads/snow_53_77919c2294.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-54.svg": {
+		"url": "/uploads/snow_54_3dc09f7d25.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-55.svg": {
+		"url": "/uploads/snow_55_71129c8e47.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-56.svg": {
+		"url": "/uploads/snow_56_e81c213628.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-57.svg": {
+		"url": "/uploads/snow_57_b469fad6c0.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-58.svg": {
+		"url": "/uploads/snow_58_710e7848f1.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-59.svg": {
+		"url": "/uploads/snow_59_557307496a.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-60.svg": {
+		"url": "/uploads/snow_60_f47cf75dc2.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-61.svg": {
+		"url": "/uploads/snow_61_c2ac1fa8b5.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-62.svg": {
+		"url": "/uploads/snow_62_6b110a6c0e.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-63.svg": {
+		"url": "/uploads/snow_63_0614832619.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-64.svg": {
+		"url": "/uploads/snow_64_ce17d068e6.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-65.svg": {
+		"url": "/uploads/snow_65_73dbe51112.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-66.svg": {
+		"url": "/uploads/snow_66_c2c5178f55.png",
+		"width": 3,
+		"height": 3
+	},
+	"/home/scene-sports/snow/snow-67.svg": {
+		"url": "/uploads/snow_67_f3bc85ee94.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/snow/snow-68.svg": {
+		"url": "/uploads/snow_68_ac4c005175.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-69.svg": {
+		"url": "/uploads/snow_69_9392f6cbf1.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/scene-sports/snow/snow-70.svg": {
+		"url": "/uploads/snow_70_7a3f64f980.png",
+		"width": 2,
+		"height": 2
+	},
+	"/home/scene-sports/sound-rings.svg": {
+		"url": "/uploads/sound_rings_d49c72d1f4.png",
+		"width": 170,
+		"height": 170
+	},
+	"/home/scene-sports/sparkle-1.svg": {
+		"url": "/uploads/sparkle_1_21ca74d3bf.png",
+		"width": 33,
+		"height": 33
+	},
+	"/home/scene-sports/sparkle-2.svg": {
+		"url": "/uploads/sparkle_2_72bd47b075.png",
+		"width": 24,
+		"height": 24
+	},
+	"/home/scene-sports/sparkle-3.svg": {
+		"url": "/uploads/sparkle_3_4e7fae98da.png",
+		"width": 21,
+		"height": 21
+	},
+	"/home/scene-sports/sparkle-4.svg": {
+		"url": "/uploads/sparkle_4_41da83f4ee.png",
+		"width": 27,
+		"height": 27
+	},
+	"/home/scene-sports/sparkle-5.svg": {
+		"url": "/uploads/sparkle_5_f6d88f6ebc.png",
+		"width": 18,
+		"height": 18
+	},
+	"/home/seasons/crayon-orange-waves.png": {
+		"url": "/uploads/crayon_orange_waves_12040594bc.png",
+		"width": 848,
+		"height": 660
+	},
+	"/home/seasons/end.svg": {
+		"url": "/uploads/end_d85031b9c5.png",
+		"width": 14,
+		"height": 14
+	},
+	"/home/seasons/eye-splash.svg": {
+		"url": "/uploads/eye_splash_c369174527.png",
+		"width": 56,
+		"height": 42
+	},
+	"/home/seasons/halftone-mask.svg": {
+		"url": "/uploads/halftone_mask_adcfb87e65.png",
+		"width": 132,
+		"height": 103
+	},
+	"/home/seasons/halftone.svg": {
+		"url": "/uploads/halftone_e38c9bf862.png",
+		"width": 130,
+		"height": 101
+	},
+	"/home/seasons/lemon-dj/dance-accents.svg": {
+		"url": "/uploads/dance_accents_995f0ef526.png",
+		"width": 48,
+		"height": 28
+	},
+	"/home/seasons/lemon-dj/dancing-arms.svg": {
+		"url": "/uploads/dancing_arms_8a71270659.png",
+		"width": 51,
+		"height": 15
+	},
+	"/home/seasons/lemon-dj/dancing-legs.svg": {
+		"url": "/uploads/dancing_legs_24e551ba2f.png",
+		"width": 33,
+		"height": 15
+	},
+	"/home/seasons/lemon-dj/headphone-band.svg": {
+		"url": "/uploads/headphone_band_e1488bc615.png",
+		"width": 35,
+		"height": 19
+	},
+	"/home/seasons/lemon-dj/headphone-earcups.svg": {
+		"url": "/uploads/headphone_earcups_231eab9131.png",
+		"width": 37,
+		"height": 11
+	},
+	"/home/seasons/lemon-dj/lemon-slice.svg": {
+		"url": "/uploads/lemon_slice_cc732ecacd.png",
+		"width": 31,
+		"height": 26
+	},
+	"/home/seasons/lemon-dj/smiling-face.svg": {
+		"url": "/uploads/smiling_face_3a0ee49876.png",
+		"width": 17,
+		"height": 9
+	},
+	"/home/seasons/path.svg": {
+		"url": "/uploads/path_7b21a885d4.png",
+		"width": 273,
+		"height": 470
+	},
+	"/home/seasons/stop-live.svg": {
+		"url": "/uploads/stop_live_3ad317f19a.png",
+		"width": 52,
+		"height": 52
+	},
+	"/home/seasons/stop-upcoming.svg": {
+		"url": "/uploads/stop_upcoming_74e43c565c.png",
+		"width": 52,
+		"height": 52
+	},
+	"/home/sparkle.svg": {
+		"url": "/uploads/sparkle_20a84b70ef.png",
+		"width": 36,
+		"height": 36
+	},
+	"/home/sports/clip-group.svg": {
+		"url": "/uploads/clip_group_84f0f860eb.png",
+		"width": 62,
+		"height": 62
+	},
+	"/home/sports/group-1.svg": {
+		"url": "/uploads/group_1_b108cdbe8a.png",
+		"width": 162,
+		"height": 139
+	},
+	"/home/sports/group-10.svg": {
+		"url": "/uploads/group_10_11913da894.png",
+		"width": 25,
+		"height": 9
+	},
+	"/home/sports/group-11.svg": {
+		"url": "/uploads/group_11_57ecacd43b.png",
+		"width": 81,
+		"height": 56
+	},
+	"/home/sports/group-2.svg": {
+		"url": "/uploads/group_2_3d6799c961.png",
+		"width": 200,
+		"height": 44
+	},
+	"/home/sports/group-3.svg": {
+		"url": "/uploads/group_3_3266c381a9.png",
+		"width": 42,
+		"height": 39
+	},
+	"/home/sports/group-4.svg": {
+		"url": "/uploads/group_4_4cde14d329.png",
+		"width": 66,
+		"height": 66
+	},
+	"/home/sports/group-5.svg": {
+		"url": "/uploads/group_5_9f04b8a7f8.png",
+		"width": 37,
+		"height": 8
+	},
+	"/home/sports/group-6.svg": {
+		"url": "/uploads/group_6_a786b0ad36.png",
+		"width": 29,
+		"height": 8
+	},
+	"/home/sports/group-7.svg": {
+		"url": "/uploads/group_7_a25f6edea8.png",
+		"width": 33,
+		"height": 8
+	},
+	"/home/sports/group-8.svg": {
+		"url": "/uploads/group_8_ae9cab8973.png",
+		"width": 41,
+		"height": 38
+	},
+	"/home/sports/group-9.svg": {
+		"url": "/uploads/group_9_68ad80ede2.png",
+		"width": 30,
+		"height": 10
+	},
+	"/home/sports/mask.svg": {
+		"url": "/uploads/mask_dfc079b4b8.png",
+		"width": 62,
+		"height": 62
+	},
+	"/home/sports/vector-1.svg": {
+		"url": "/uploads/vector_1_16f0dc6d39.png",
+		"width": 67,
+		"height": 67
+	},
+	"/home/sports/vector-2.svg": {
+		"url": "/uploads/vector_2_cd5ea2f429.png",
+		"width": 67,
+		"height": 67
+	},
+	"/home/sports/vector-3.svg": {
+		"url": "/uploads/vector_3_9473b4888b.png",
+		"width": 64,
+		"height": 64
+	},
+	"/home/sports/vector-4.svg": {
+		"url": "/uploads/vector_4_b9d1bfbccc.png",
+		"width": 26,
+		"height": 6
+	},
+	"/home/sports/vector-5.svg": {
+		"url": "/uploads/vector_5_bf93938145.png",
+		"width": 20,
+		"height": 19
+	},
+	"/home/sports/vector-6.svg": {
+		"url": "/uploads/vector_6_a17ca6f9a7.png",
+		"width": 14,
+		"height": 13
+	},
+	"/home/sports/vector-8.svg": {
+		"url": "/uploads/vector_8_55ca6caf51.png",
+		"width": 12,
+		"height": 12
+	},
+	"/home/sports/vector-9.svg": {
+		"url": "/uploads/vector_9_4392fbc0d8.png",
+		"width": 10,
+		"height": 10
+	},
+	"/home/stage-mic/curly-cable.svg": {
+		"url": "/uploads/curly_cable_bb2b333458.png",
+		"width": 13,
+		"height": 14
+	},
+	"/home/stage-mic/festival-marks.svg": {
+		"url": "/uploads/festival_marks_6dd0338a02.png",
+		"width": 29,
+		"height": 25
+	},
+	"/home/stage-mic/left-star.svg": {
+		"url": "/uploads/left_star_8694c0c959.png",
+		"width": 6,
+		"height": 5
+	},
+	"/home/stage-mic/lower-left-spark.svg": {
+		"url": "/uploads/lower_left_spark_191aae166b.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/stage-mic/microphone.svg": {
+		"url": "/uploads/microphone_3373f87be4.png",
+		"width": 13,
+		"height": 21
+	},
+	"/home/stage-mic/right-spark.svg": {
+		"url": "/uploads/right_spark_29b9aa9afc.png",
+		"width": 4,
+		"height": 4
+	},
+	"/home/stage-mic/stand.svg": {
+		"url": "/uploads/stand_da1262968a.png",
+		"width": 11,
+		"height": 12
+	},
+	"/home/stage-mic/upper-right-star.svg": {
+		"url": "/uploads/upper_right_star_3281ed8cea.png",
+		"width": 5,
+		"height": 5
+	},
+	"/home/sticker-chunky-star.svg": {
+		"url": "/uploads/sticker_chunky_star_72b280a992.png",
+		"width": 45,
+		"height": 44
+	},
+	"/home/sticker-eye-burst.png": {
+		"url": "/uploads/sticker_eye_burst_efecf868b8.png",
+		"width": 121,
+		"height": 121
+	},
+	"/home/sticker-spiral-sun.svg": {
+		"url": "/uploads/sticker_spiral_sun_1c0f55f6c9.png",
+		"width": 91,
+		"height": 93
+	},
+	"/home/sunglasses-sun/flame-rays.svg": {
+		"url": "/uploads/flame_rays_f132e0b63e.png",
+		"width": 31,
+		"height": 31
+	},
+	"/home/sunglasses-sun/halftone.svg": {
+		"url": "/uploads/halftone_edae816b46.png",
+		"width": 14,
+		"height": 14
+	},
+	"/home/sunglasses-sun/nose-and-grin.svg": {
+		"url": "/uploads/nose_and_grin_3759fb3b07.png",
+		"width": 11,
+		"height": 7
+	},
+	"/home/sunglasses-sun/ray-accents.svg": {
+		"url": "/uploads/ray_accents_7bec4ace84.png",
+		"width": 24,
+		"height": 25
+	},
+	"/home/sunglasses-sun/sun-face.svg": {
+		"url": "/uploads/sun_face_d78e6860cb.png",
+		"width": 19,
+		"height": 19
+	},
+	"/home/sunglasses-sun/sunglasses.svg": {
+		"url": "/uploads/sunglasses_9a90558888.png",
+		"width": 18,
+		"height": 7
+	},
+	"/home/ticker/torn-edge.svg": {
+		"url": "/uploads/torn_edge_33ee9dba74.png",
+		"width": 390,
+		"height": 6
+	},
+	"/home2/fizz.mp4": {
+		"url": "/uploads/fizz_a7e1d008d5.mp4"
+	},
+	"/home2/hero-bottle.jpg": {
+		"url": "/uploads/hero_bottle_98409b967f.jpg",
+		"width": 990,
+		"height": 2120
+	},
+	"/home2/prize-headphones.png": {
+		"url": "/uploads/prize_headphones_b21b454e3c.png",
+		"width": 503,
+		"height": 640
+	},
+	"/home2/prize-pass.png": {
+		"url": "/uploads/prize_pass_75bcf9ad71.png",
+		"width": 270,
+		"height": 640
+	},
+	"/home2/prize-ticket.png": {
+		"url": "/uploads/prize_ticket_1b93e728d7.png",
+		"width": 640,
+		"height": 508
+	},
+	"/home2/title-greet.png": {
+		"url": "/uploads/title_greet_927ae478bc.png",
+		"width": 748,
+		"height": 343
+	},
+	"/home2/title-sparkle.png": {
+		"url": "/uploads/title_sparkle_493483206f.png",
+		"width": 94,
+		"height": 94
+	},
+	"/home2/title-subscription.png": {
+		"url": "/uploads/title_subscription_0973be4b4c.png",
+		"width": 1144,
+		"height": 276
+	},
+	"/home2/title-tickets.png": {
+		"url": "/uploads/title_tickets_f320960b88.png",
+		"width": 896,
+		"height": 295
+	},
+	"/home3/can-blank.webp": {
+		"url": "/uploads/can_blank_5946259b60.webp",
+		"width": 1325,
+		"height": 1325
+	},
+	"/home3/can-lolla.webp": {
+		"url": "/uploads/can_lolla_9b7396247d.webp",
+		"width": 1133,
+		"height": 1133
+	},
+	"/home3/d1-condensation.webp": {
+		"url": "/uploads/d1_condensation_6276baf5f0.webp",
+		"width": 1012,
+		"height": 1012
+	},
+	"/home3/d1-sky.webp": {
+		"url": "/uploads/d1_sky_5cdc7ba7b5.webp",
+		"width": 1200,
+		"height": 1128
+	},
+	"/home3/prize-laminate.webp": {
+		"url": "/uploads/prize_laminate_77b08eac1f.webp",
+		"width": 117,
+		"height": 183
+	},
+	"/home3/prize-pass.webp": {
+		"url": "/uploads/prize_pass_40cf6f33aa.webp",
+		"width": 124,
+		"height": 153
+	},
+	"/home3/prize-spotify.webp": {
+		"url": "/uploads/prize_spotify_3fe9392d35.webp",
+		"width": 133,
+		"height": 126
+	},
+	"/home3/scroll-chevrons.svg": {
+		"url": "/uploads/scroll_chevrons_2e191840a5.png",
+		"width": 30,
+		"height": 30
+	},
+	"/home3/sparkle.svg": {
+		"url": "/uploads/sparkle_52172c462a.png",
+		"width": 24,
+		"height": 24
+	},
+	"/home3/store-amazon.webp": {
+		"url": "/uploads/store_amazon_c560ca720a.webp",
+		"width": 170,
+		"height": 170
+	},
+	"/home3/store-bigbasket.webp": {
+		"url": "/uploads/store_bigbasket_1f7c2be7bd.webp",
+		"width": 170,
+		"height": 170
+	},
+	"/home3/store-blinkit.webp": {
+		"url": "/uploads/store_blinkit_dc225abe3a.webp",
+		"width": 170,
+		"height": 170
+	},
+	"/home3/store-flipkart.webp": {
+		"url": "/uploads/store_flipkart_5e37fc5c24.webp",
+		"width": 170,
+		"height": 170
+	},
+	"/home3/store-instamart.webp": {
+		"url": "/uploads/store_instamart_99f7309795.webp",
+		"width": 170,
+		"height": 170
+	},
+	"/home3/t-coming-soon.webp": {
+		"url": "/uploads/t_coming_soon_f9e528f834.webp",
+		"width": 372,
+		"height": 68
+	},
+	"/home3/t-daily-tasks.webp": {
+		"url": "/uploads/t_daily_tasks_8066f262c9.webp",
+		"width": 271,
+		"height": 57
+	},
+	"/home3/t-fresh-beats.webp": {
+		"url": "/uploads/t_fresh_beats_eed0d1fd24.webp",
+		"width": 417,
+		"height": 126
+	},
+	"/home3/t-freshness-zones.webp": {
+		"url": "/uploads/t_freshness_zones_4b8c46b3b7.webp",
+		"width": 640,
+		"height": 71
+	},
+	"/home3/t-rewards.webp": {
+		"url": "/uploads/t_rewards_2237eb60c5.webp",
+		"width": 170,
+		"height": 36
+	},
+	"/home3/title-a-bottle.webp": {
+		"url": "/uploads/title_a_bottle_83722a9538.webp",
+		"width": 987,
+		"height": 223
+	},
+	"/home3/title-sparkles.svg": {
+		"url": "/uploads/title_sparkles_93fcc5d564.png",
+		"width": 305,
+		"height": 96
+	},
+	"/icons/basketball.svg": {
+		"url": "/uploads/basketball_21ac2dfb67.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/bell.svg": {
+		"url": "/uploads/bell_64e13519bd.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/bottle.svg": {
+		"url": "/uploads/bottle_ab9cbf78d4.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/buy-now.svg": {
+		"url": "/uploads/buy_now_1f6843847e.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/calendar.svg": {
+		"url": "/uploads/calendar_83e3f93a79.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/camera.svg": {
+		"url": "/uploads/camera_dded392b6c.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/check.svg": {
+		"url": "/uploads/check_ab8f49f291.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/chevron-down.svg": {
+		"url": "/uploads/chevron_down_6119e1e631.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/chevron-left.svg": {
+		"url": "/uploads/chevron_left_94dc6f73a1.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/chevron-right.svg": {
+		"url": "/uploads/chevron_right_3667661ec9.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/chevron-up.svg": {
+		"url": "/uploads/chevron_up_c9ca141e80.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/close.svg": {
+		"url": "/uploads/close_56c0c40df1.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/document.svg": {
+		"url": "/uploads/document_4b726b6038.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/edit.svg": {
+		"url": "/uploads/edit_1de9ecd247.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/explore.svg": {
+		"url": "/uploads/explore_f9d2f5580b.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/facebook.svg": {
+		"url": "/uploads/facebook_9d7211951a.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/fire.svg": {
+		"url": "/uploads/fire_132b40cf6c.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/gamepad.svg": {
+		"url": "/uploads/gamepad_0fcd7edb6b.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/gift.svg": {
+		"url": "/uploads/gift_870a0b372a.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/headset.svg": {
+		"url": "/uploads/headset_55d2323171.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/help.svg": {
+		"url": "/uploads/help_d31b2b9d5f.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/home.svg": {
+		"url": "/uploads/home_e643d5964c.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/info.svg": {
+		"url": "/uploads/info_fdbb50ec8c.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/instagram.svg": {
+		"url": "/uploads/instagram_764dd43bfa.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/language.svg": {
+		"url": "/uploads/language_de36975cce.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/leaderboard.svg": {
+		"url": "/uploads/leaderboard_8216263eac.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/location.svg": {
+		"url": "/uploads/location_ae26db04c0.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/lock.svg": {
+		"url": "/uploads/lock_b444345143.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/log-out.svg": {
+		"url": "/uploads/log_out_bdff7bb934.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/mail.svg": {
+		"url": "/uploads/mail_c96f5456e8.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/menu.svg": {
+		"url": "/uploads/menu_a5962d1b03.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/merch.svg": {
+		"url": "/uploads/merch_84535a3ac2.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/music.svg": {
+		"url": "/uploads/music_89947d835f.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/my-wins.svg": {
+		"url": "/uploads/my_wins_830759d799.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/phone.svg": {
+		"url": "/uploads/phone_918a7f5fa8.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/points.svg": {
+		"url": "/uploads/points_8e0d4cd889.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/preferences.svg": {
+		"url": "/uploads/preferences_0d23ce3065.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/refresh.svg": {
+		"url": "/uploads/refresh_fa50579bdc.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/scan.svg": {
+		"url": "/uploads/scan_ae3e0e0304.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/share.svg": {
+		"url": "/uploads/share_d6d05a9e7a.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/shopping-bag.svg": {
+		"url": "/uploads/shopping_bag_66ddc2cb9e.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/star.svg": {
+		"url": "/uploads/star_3af5af41cb.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/ticket.svg": {
+		"url": "/uploads/ticket_f1242f3c8f.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/timer.svg": {
+		"url": "/uploads/timer_42e659673d.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/trophy.svg": {
+		"url": "/uploads/trophy_86ef5d7542.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/user.svg": {
+		"url": "/uploads/user_d6b60d2451.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/video.svg": {
+		"url": "/uploads/video_781155a4d9.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/x.svg": {
+		"url": "/uploads/x_e2c11a4f52.png",
+		"width": 24,
+		"height": 24
+	},
+	"/icons/youtube.svg": {
+		"url": "/uploads/youtube_1c3b3f92be.png",
+		"width": 24,
+		"height": 24
+	},
+	"/leaderboard/h-leaderboard.png": {
+		"url": "/uploads/h_leaderboard_5ad0432d58.png",
+		"width": 513,
+		"height": 71
+	},
+	"/leaderboard/h-top-spot.png": {
+		"url": "/uploads/h_top_spot_038255e733.png",
+		"width": 808,
+		"height": 180
+	},
+	"/leaderboard/h-your-rank.png": {
+		"url": "/uploads/h_your_rank_2e3b2df7ef.png",
+		"width": 236,
+		"height": 44
+	},
+	"/leaderboard/icon-back.svg": {
+		"url": "/uploads/icon_back_ab1f86216b.png",
+		"width": 20,
+		"height": 20
+	},
+	"/leaderboard/icon-calendar-week.svg": {
+		"url": "/uploads/icon_calendar_week_a414c8cc80.png",
+		"width": 20,
+		"height": 20
+	},
+	"/leaderboard/icon-calendar.svg": {
+		"url": "/uploads/icon_calendar_4fc33b39b0.png",
+		"width": 18,
+		"height": 18
+	},
+	"/leaderboard/icon-player-you.svg": {
+		"url": "/uploads/icon_player_you_c18707c57d.png",
+		"width": 16,
+		"height": 16
+	},
+	"/leaderboard/icon-player.svg": {
+		"url": "/uploads/icon_player_2bbe274f21.png",
+		"width": 16,
+		"height": 16
+	},
+	"/leaderboard/icon-trophy.svg": {
+		"url": "/uploads/icon_trophy_78567dc991.png",
+		"width": 28,
+		"height": 28
+	},
+	"/leaderboard/plate-condensation.webp": {
+		"url": "/uploads/plate_condensation_c3fee06350.webp",
+		"width": 1060,
+		"height": 1092
+	},
+	"/leaderboard/prize-meet.png": {
+		"url": "/uploads/prize_meet_1ee7d9c3de.png",
+		"width": 91,
+		"height": 134
+	},
+	"/leaderboard/prize-pass.png": {
+		"url": "/uploads/prize_pass_85fac58336.png",
+		"width": 104,
+		"height": 139
+	},
+	"/leaderboard/prize-pending-you.png": {
+		"url": "/uploads/prize_pending_you_2fdf061932.png",
+		"width": 97,
+		"height": 73
+	},
+	"/leaderboard/prize-pending.png": {
+		"url": "/uploads/prize_pending_ce55186a30.png",
+		"width": 97,
+		"height": 73
+	},
+	"/leaderboard/prize-spotify.png": {
+		"url": "/uploads/prize_spotify_25547c3526.png",
+		"width": 140,
+		"height": 111
+	},
+	"/leaderboard/sticker-wild-flower.png": {
+		"url": "/uploads/sticker_wild_flower_860ccb2be7.png",
+		"width": 187,
+		"height": 170
+	},
+	"/media/bottle-icon.svg": {
+		"url": "/uploads/bottle_icon_b9f991baef.png",
+		"width": 12,
+		"height": 22
+	},
+	"/media/footer-sprite-logo.png": {
+		"url": "/uploads/footer_sprite_logo_2e2b6c3e38.png",
+		"width": 252,
+		"height": 103
+	},
+	"/media/lol-flamingo.jpg": {
+		"url": "/uploads/lol_flamingo_4c5041f7e8.jpg",
+		"width": 482,
+		"height": 482
+	},
+	"/media/lol-lemur.jpg": {
+		"url": "/uploads/lol_lemur_797faf3180.jpg",
+		"width": 385,
+		"height": 481
+	},
+	"/media/lol-lion.jpg": {
+		"url": "/uploads/lol_lion_7caacc0f0f.jpg",
+		"width": 481,
+		"height": 325
+	},
+	"/media/play-button.svg": {
+		"url": "/uploads/play_button_8e25f7acf8.png",
+		"width": 56,
+		"height": 56
+	},
+	"/media/play-small.svg": {
+		"url": "/uploads/play_small_673922fb2d.png",
+		"width": 23,
+		"height": 23
+	},
+	"/media/truth-spice-arshdeep-samreen.jpg": {
+		"url": "/uploads/truth_spice_arshdeep_samreen_dcbab062b2.jpg",
+		"width": 1280,
+		"height": 720
+	},
+	"/media/truth-spice-kullu-larissa.jpg": {
+		"url": "/uploads/truth_spice_kullu_larissa_5e4b1b2686.jpg",
+		"width": 1280,
+		"height": 720
+	},
+	"/media/truth-spice-shruti-shantanu.jpg": {
+		"url": "/uploads/truth_spice_shruti_shantanu_d4d231ad59.jpg",
+		"width": 1280,
+		"height": 720
+	},
+	"/menu2/avatar.png": {
+		"url": "/uploads/avatar_d08d682b7b.png",
+		"width": 63,
+		"height": 84
+	},
+	"/my-wins/festival-stage/crowd.svg": {
+		"url": "/uploads/crowd_1e992fde74.png",
+		"width": 329,
+		"height": 78
+	},
+	"/my-wins/festival-stage/flags.svg": {
+		"url": "/uploads/flags_0373982d76.png",
+		"width": 302,
+		"height": 89
+	},
+	"/my-wins/festival-stage/hanging-lights.svg": {
+		"url": "/uploads/hanging_lights_175bf1abb8.png",
+		"width": 169,
+		"height": 32
+	},
+	"/my-wins/festival-stage/stage-equipment.svg": {
+		"url": "/uploads/stage_equipment_759ae2499d.png",
+		"width": 174,
+		"height": 38
+	},
+	"/my-wins/festival-stage/stage-frame.svg": {
+		"url": "/uploads/stage_frame_393ca94b26.png",
+		"width": 274,
+		"height": 114
+	},
+	"/my-wins/festival-stage/tent-roof.svg": {
+		"url": "/uploads/tent_roof_a433fd3ae5.png",
+		"width": 278,
+		"height": 82
+	},
+	"/my-wins/headphones.svg": {
+		"url": "/uploads/headphones_9d9f1ead20.png",
+		"width": 240,
+		"height": 220
+	},
+	"/my-wins/ice-cubes.png": {
+		"url": "/uploads/ice_cubes_d6f8257410.png",
+		"width": 72,
+		"height": 436
+	},
+	"/my-wins/level-dot.svg": {
+		"url": "/uploads/level_dot_ca68aa49bc.png",
+		"width": 10,
+		"height": 10
+	},
+	"/my-wins/level-line.svg": {
+		"url": "/uploads/level_line_0bf5691843.png",
+		"width": 119,
+		"height": 2
+	},
+	"/my-wins/mixtape.svg": {
+		"url": "/uploads/mixtape_02328404aa.png",
+		"width": 240,
+		"height": 157
+	},
+	"/my-wins/pink-zigzag.png": {
+		"url": "/uploads/pink_zigzag_62adbdd8ec.png",
+		"width": 448,
+		"height": 1168
+	},
+	"/my-wins/spiral-sun.png": {
+		"url": "/uploads/spiral_sun_564404882c.png",
+		"width": 405,
+		"height": 398
+	},
+	"/my-wins/sprite-bottle.png": {
+		"url": "/uploads/sprite_bottle_44f53f863b.png",
+		"width": 831,
+		"height": 831
+	},
+	"/my-wins/tier-dot-active.svg": {
+		"url": "/uploads/tier_dot_active_7b31cf6387.png",
+		"width": 16,
+		"height": 16
+	},
+	"/my-wins/tier-dot.svg": {
+		"url": "/uploads/tier_dot_7e07b8a15f.png",
+		"width": 16,
+		"height": 16
+	},
+	"/my-wins/torn-paper-edge.svg": {
+		"url": "/uploads/torn_paper_edge_a619784ee5.png",
+		"width": 390,
+		"height": 6
+	},
+	"/my-wins/white-flower.svg": {
+		"url": "/uploads/white_flower_66a9c24f6c.png",
+		"width": 44,
+		"height": 34
+	},
+	"/my-wins2/bottle-dots-lit.svg": {
+		"url": "/uploads/bottle_dots_lit_ada8455bd6.png",
+		"width": 177,
+		"height": 624
+	},
+	"/my-wins2/bottle-dots.svg": {
+		"url": "/uploads/bottle_dots_9cee2ad1e5.png",
+		"width": 177,
+		"height": 624
+	},
+	"/my-wins2/bottle-glass.svg": {
+		"url": "/uploads/bottle_glass_57942374b9.png",
+		"width": 181,
+		"height": 628
+	},
+	"/my-wins2/bottle-mask.svg": {
+		"url": "/uploads/bottle_mask_040bc1a2ce.png",
+		"width": 181,
+		"height": 628
+	},
+	"/my-wins2/h-daily-tasks.svg": {
+		"url": "/uploads/h_daily_tasks_c70b29cdec.png",
+		"width": 91,
+		"height": 19
+	},
+	"/my-wins2/h-fill-the-bottle.svg": {
+		"url": "/uploads/h_fill_the_bottle_834fc32825.png",
+		"width": 125,
+		"height": 81
+	},
+	"/my-wins2/h-first-win.svg": {
+		"url": "/uploads/h_first_win_44e0be4abd.png",
+		"width": 250,
+		"height": 23
+	},
+	"/my-wins2/h-fresh-rewards.svg": {
+		"url": "/uploads/h_fresh_rewards_738905d803.png",
+		"width": 158,
+		"height": 15
+	},
+	"/my-wins2/h-my-wins.svg": {
+		"url": "/uploads/h_my_wins_13319b0c7a.png",
+		"width": 135,
+		"height": 38
+	},
+	"/my-wins2/ic-gamepad.svg": {
+		"url": "/uploads/ic_gamepad_d125d41498.png",
+		"width": 60,
+		"height": 60
+	},
+	"/my-wins2/ic-gift.svg": {
+		"url": "/uploads/ic_gift_e922475b54.png",
+		"width": 84,
+		"height": 84
+	},
+	"/my-wins2/ic-user.svg": {
+		"url": "/uploads/ic_user_5eca16cea1.png",
+		"width": 66,
+		"height": 66
+	},
+	"/my-wins2/plate-condensation.png": {
+		"url": "/uploads/plate_condensation_f5d2e6392d.png",
+		"width": 697,
+		"height": 816
+	},
+	"/my-wins2/reward-lolla.png": {
+		"url": "/uploads/reward_lolla_697cd19a67.png",
+		"width": 104,
+		"height": 139
+	},
+	"/my-wins2/reward-spotify.png": {
+		"url": "/uploads/reward_spotify_b137b9f575.png",
+		"width": 140,
+		"height": 111
+	},
+	"/pages/frost.webp": {
+		"url": "/uploads/frost_5a6cd4aa01.webp",
+		"width": 184,
+		"height": 210
+	},
+	"/pages/h-leader.png": {
+		"url": "/uploads/h_leader_0e4bb0a878.png",
+		"width": 661,
+		"height": 88
+	},
+	"/pages/h-rank.png": {
+		"url": "/uploads/h_rank_ed324d3dc3.png",
+		"width": 378,
+		"height": 71
+	},
+	"/pages/ic-meet.png": {
+		"url": "/uploads/ic_meet_2f9a5206d4.png",
+		"width": 108,
+		"height": 108
+	},
+	"/pages/top-band.jpg": {
+		"url": "/uploads/top_band_40298b049f.jpg",
+		"width": 1170,
+		"height": 552
+	},
+	"/profile/avatar-face.svg": {
+		"url": "/uploads/avatar_face_6352e24e72.png",
+		"width": 21,
+		"height": 28
+	},
+	"/profile/chevron-down.svg": {
+		"url": "/uploads/chevron_down_0926123f12.png",
+		"width": 20,
+		"height": 20
+	},
+	"/profile/chevron-up.svg": {
+		"url": "/uploads/chevron_up_426847b038.png",
+		"width": 20,
+		"height": 20
+	},
+	"/profile/icon-person.svg": {
+		"url": "/uploads/icon_person_6e61570b5c.png",
+		"width": 22,
+		"height": 22
+	},
+	"/profile/icon-sliders.svg": {
+		"url": "/uploads/icon_sliders_d483d3dd20.png",
+		"width": 22,
+		"height": 22
+	},
+	"/profile2/avatar.svg": {
+		"url": "/uploads/avatar_0c36dc2cfc.png",
+		"width": 63,
+		"height": 84
+	},
+	"/profile2/frost-br.png": {
+		"url": "/uploads/frost_br_f06d77c4d7.png",
+		"width": 135,
+		"height": 154
+	},
+	"/profile2/frost-tl.png": {
+		"url": "/uploads/frost_tl_52bbace73c.png",
+		"width": 168,
+		"height": 192
+	},
+	"/profile2/h-have-code.svg": {
+		"url": "/uploads/h_have_code_4143046f29.png",
+		"width": 265,
+		"height": 24
+	},
+	"/profile2/h-invite-friends.svg": {
+		"url": "/uploads/h_invite_friends_7762b20045.png",
+		"width": 175,
+		"height": 24
+	},
+	"/profile2/h-invite-sent.svg": {
+		"url": "/uploads/h_invite_sent_5211fc861f.png",
+		"width": 135,
+		"height": 18
+	},
+	"/profile2/h-my-profile.svg": {
+		"url": "/uploads/h_my_profile_533980ce7c.png",
+		"width": 168,
+		"height": 38
+	},
+	"/profile2/h-todays-invites.svg": {
+		"url": "/uploads/h_todays_invites_99ba24e94f.png",
+		"width": 119,
+		"height": 19
+	},
+	"/profile2/ic-back.svg": {
+		"url": "/uploads/ic_back_5145c5e8ae.png",
+		"width": 60,
+		"height": 60
+	},
+	"/profile2/ic-check.svg": {
+		"url": "/uploads/ic_check_67e5c52e63.png",
+		"width": 60,
+		"height": 60
+	},
+	"/profile2/ic-chevron-down.svg": {
+		"url": "/uploads/ic_chevron_down_289a2934da.png",
+		"width": 60,
+		"height": 60
+	},
+	"/profile2/ic-friend.svg": {
+		"url": "/uploads/ic_friend_587054dca8.png",
+		"width": 60,
+		"height": 60
+	},
+	"/profile2/ic-lock.svg": {
+		"url": "/uploads/ic_lock_e5a75368c6.png",
+		"width": 60,
+		"height": 60
+	},
+	"/profile2/ic-pencil.svg": {
+		"url": "/uploads/ic_pencil_06f14d3c8f.png",
+		"width": 60,
+		"height": 60
+	},
+	"/profile2/ic-smile.svg": {
+		"url": "/uploads/ic_smile_fc09c86e5d.png",
+		"width": 72,
+		"height": 72
+	},
+	"/profile2/ic-ticket.svg": {
+		"url": "/uploads/ic_ticket_20204cda43.png",
+		"width": 84,
+		"height": 84
+	},
+	"/profile2/ic-user-plus.svg": {
+		"url": "/uploads/ic_user_plus_9e2c13fe96.png",
+		"width": 72,
+		"height": 72
+	},
+	"/profile2/ic-user.svg": {
+		"url": "/uploads/ic_user_1a6d998933.png",
+		"width": 72,
+		"height": 72
+	},
+	"/profile2/plate-condensation.png": {
+		"url": "/uploads/plate_condensation_76d756e138.png",
+		"width": 701,
+		"height": 701
+	},
+	"/profile2/vibe-1.png": {
+		"url": "/uploads/vibe_1_565a837b01.png",
+		"width": 858,
+		"height": 564
+	},
+	"/profile2/vibe-2.png": {
+		"url": "/uploads/vibe_2_786407b011.png",
+		"width": 858,
+		"height": 564
+	},
+	"/profile2/vibe-3.png": {
+		"url": "/uploads/vibe_3_0cc9e493cb.png",
+		"width": 858,
+		"height": 564
+	},
+	"/shared/buy-now-badge.svg": {
+		"url": "/uploads/buy_now_badge_8fbd7af944.png",
+		"width": 26,
+		"height": 26
+	},
+	"/shared/buy-now-bottle.png": {
+		"url": "/uploads/buy_now_bottle_f0111d3f08.png",
+		"width": 490,
+		"height": 509
+	},
+	"/shared/condensation.png": {
+		"url": "/uploads/condensation_7733ce0e97.png",
+		"width": 2747,
+		"height": 2747
+	},
+	"/shared/crown-coin.svg": {
+		"url": "/uploads/crown_coin_d1c522df7f.png",
+		"width": 18,
+		"height": 18
+	},
+	"/shared/hamburger.svg": {
+		"url": "/uploads/hamburger_068b715674.png",
+		"width": 24,
+		"height": 17
+	},
+	"/shared/header-condensation.png": {
+		"url": "/uploads/header_condensation_a4b7a56f78.png",
+		"width": 1170,
+		"height": 186
+	},
+	"/shared/legal-mark.svg": {
+		"url": "/uploads/legal_mark_c7b81fd78d.png",
+		"width": 6,
+		"height": 5
+	},
+	"/shared/nav-home-active.svg": {
+		"url": "/uploads/nav_home_active_9cb3a59a5f.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-home-inactive.svg": {
+		"url": "/uploads/nav_home_inactive_c446978117.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-how-to-active.svg": {
+		"url": "/uploads/nav_how_to_active_16a188768a.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-how-to-inactive.svg": {
+		"url": "/uploads/nav_how_to_inactive_1da817d4a6.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-leaderboard-active.svg": {
+		"url": "/uploads/nav_leaderboard_active_cdc539a1c5.png",
+		"width": 18,
+		"height": 18
+	},
+	"/shared/nav-leaderboard-inactive.svg": {
+		"url": "/uploads/nav_leaderboard_inactive_4eaa103de6.png",
+		"width": 18,
+		"height": 18
+	},
+	"/shared/nav-media-active.svg": {
+		"url": "/uploads/nav_media_active_4ab9846e31.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-media-inactive.svg": {
+		"url": "/uploads/nav_media_inactive_becd7f1552.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-my-wins-active.svg": {
+		"url": "/uploads/nav_my_wins_active_426edad5a9.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/nav-my-wins-inactive.svg": {
+		"url": "/uploads/nav_my_wins_inactive_3d399eb0ca.png",
+		"width": 24,
+		"height": 24
+	},
+	"/shared/points-coin.svg": {
+		"url": "/uploads/points_coin_eaf3d8476c.png",
+		"width": 18,
+		"height": 18
+	},
+	"/shared/sprite-logo.png": {
+		"url": "/uploads/sprite_logo_fe4f170ec4.png",
+		"width": 284,
+		"height": 160
+	},
+	"/shared/sprite-wordmark.png": {
+		"url": "/uploads/sprite_wordmark_ca9317c1f6.png",
+		"width": 400,
+		"height": 163
+	},
+	"/shared/torn-paper-edge.svg": {
+		"url": "/uploads/torn_paper_edge_e3902db1dd.png",
+		"width": 390,
+		"height": 10
+	},
+	"/spaces/banner-beats.jpg": {
+		"url": "/uploads/banner_beats_f29e8e77ac.jpg",
+		"width": 700,
+		"height": 360
+	},
+	"/spaces/banner-hoops.jpg": {
+		"url": "/uploads/banner_hoops_f66830f6d2.jpg",
+		"width": 700,
+		"height": 360
+	},
+	"/spaces/banner-tap.jpg": {
+		"url": "/uploads/banner_tap_ad60284e89.jpg",
+		"width": 700,
+		"height": 360
+	},
+	"/spaces/beats/can.webp": {
+		"url": "/uploads/can_ec6bc60647.webp",
+		"width": 1472,
+		"height": 1472
+	},
+	"/spaces/beats/crowd.webp": {
+		"url": "/uploads/crowd_8f559d90f9.webp",
+		"width": 786,
+		"height": 1520
+	},
+	"/spaces/beats/divider.webp": {
+		"url": "/uploads/divider_729e0f99f1.webp",
+		"width": 1179,
+		"height": 132
+	},
+	"/spaces/beats/drop-meet.webp": {
+		"url": "/uploads/drop_meet_6315d6e55a.webp",
+		"width": 518,
+		"height": 743
+	},
+	"/spaces/beats/drop-spotify.webp": {
+		"url": "/uploads/drop_spotify_83f954ad49.webp",
+		"width": 234,
+		"height": 528
+	},
+	"/spaces/beats/drop-tickets.webp": {
+		"url": "/uploads/drop_tickets_f23969f12e.webp",
+		"width": 437,
+		"height": 800
+	},
+	"/spaces/beats/fold2.webp": {
+		"url": "/uploads/fold2_967b173e2c.webp",
+		"width": 786,
+		"height": 1920
+	},
+	"/spaces/beats/fold4.webp": {
+		"url": "/uploads/fold4_f2e81a05fe.webp",
+		"width": 786,
+		"height": 1792
+	},
+	"/spaces/beats/logos.webp": {
+		"url": "/uploads/logos_3c2bf31ce1.webp",
+		"width": 521,
+		"height": 187
+	},
+	"/spaces/beats/n01.webp": {
+		"url": "/uploads/n01_632d700bff.webp",
+		"width": 98,
+		"height": 72
+	},
+	"/spaces/beats/n02.webp": {
+		"url": "/uploads/n02_30c9689b8a.webp",
+		"width": 107,
+		"height": 72
+	},
+	"/spaces/beats/n03.webp": {
+		"url": "/uploads/n03_3aededb114.webp",
+		"width": 106,
+		"height": 72
+	},
+	"/spaces/beats/stage.webp": {
+		"url": "/uploads/stage_fd5cd1c880.webp",
+		"width": 1035,
+		"height": 1200
+	},
+	"/spaces/beats/stub.svg": {
+		"url": "/uploads/stub_1a2a78fb96.png",
+		"width": 389,
+		"height": 153
+	},
+	"/spaces/beats/t-fresh-beats.webp": {
+		"url": "/uploads/t_fresh_beats_3e1f8ad930.webp",
+		"width": 457,
+		"height": 321
+	},
+	"/spaces/beats/t-fresh-tap.webp": {
+		"url": "/uploads/t_fresh_tap_a6ad8ef01f.webp",
+		"width": 642,
+		"height": 203
+	},
+	"/spaces/beats/t-from-the-crowd.webp": {
+		"url": "/uploads/t_from_the_crowd_6f48d644bb.webp",
+		"width": 615,
+		"height": 71
+	},
+	"/spaces/beats/t-know-before.webp": {
+		"url": "/uploads/t_know_before_14d68fc7d3.webp",
+		"width": 764,
+		"height": 89
+	},
+	"/spaces/beats/t-up-for-grabs.webp": {
+		"url": "/uploads/t_up_for_grabs_4fa405784e.webp",
+		"width": 474,
+		"height": 89
+	},
+	"/spaces/beats/top-band.webp": {
+		"url": "/uploads/top_band_0ba7236dba.webp",
+		"width": 850,
+		"height": 336
+	},
+	"/spaces/beats/v-decks.webp": {
+		"url": "/uploads/v_decks_9fa3a01a52.webp",
+		"width": 720,
+		"height": 960
+	},
+	"/spaces/beats/v-front-row.webp": {
+		"url": "/uploads/v_front_row_bd1e4d2075.webp",
+		"width": 720,
+		"height": 960
+	},
+	"/spaces/beats/v-main-stage.webp": {
+		"url": "/uploads/v_main_stage_0346e650ec.webp",
+		"width": 720,
+		"height": 960
+	},
+	"/spaces/beats/world.webp": {
+		"url": "/uploads/world_aa06220514.webp",
+		"width": 786,
+		"height": 1704
+	},
+	"/spaces/ice-basketball.png": {
+		"url": "/uploads/ice_basketball_0d47fbc941.png",
+		"width": 276,
+		"height": 276
+	},
+	"/spaces/ice-music.png": {
+		"url": "/uploads/ice_music_69c838251f.png",
+		"width": 217,
+		"height": 276
+	},
+	"/spaces/s-all-games.png": {
+		"url": "/uploads/s_all_games_52ca6c7909.png",
+		"width": 381,
+		"height": 89
+	},
+	"/spaces/s-experience.png": {
+		"url": "/uploads/s_experience_65f154195b.png",
+		"width": 620,
+		"height": 89
+	},
+	"/spaces/s-front-row.jpg": {
+		"url": "/uploads/s_front_row_9f78d8a266.jpg",
+		"width": 280,
+		"height": 496
+	},
+	"/spaces/s-highlights.png": {
+		"url": "/uploads/s_highlights_0e6bcf65fd.png",
+		"width": 668,
+		"height": 90
+	},
+	"/spaces/s-quick-shots.png": {
+		"url": "/uploads/s_quick_shots_7e04941ae2.png",
+		"width": 452,
+		"height": 85
+	},
+	"/spaces/s-sing-along.jpg": {
+		"url": "/uploads/s_sing_along_58398083e3.jpg",
+		"width": 280,
+		"height": 496
+	},
+	"/spaces/s-your-moves.png": {
+		"url": "/uploads/s_your_moves_907b7292ee.png",
+		"width": 439,
+		"height": 71
+	},
+	"/spaces/t-hoops.png": {
+		"url": "/uploads/t_hoops_6d01468264.png",
+		"width": 800,
+		"height": 200
+	},
+	"/spaces/t-tap.png": {
+		"url": "/uploads/t_tap_2befe335f6.png",
+		"width": 613,
+		"height": 200
+	},
+	"/spaces/u-h-loka.jpg": {
+		"url": "/uploads/u_h_loka_7d67facd13.jpg",
+		"width": 330,
+		"height": 440
+	},
+	"/spaces/u-h-pixel.jpg": {
+		"url": "/uploads/u_h_pixel_7f5d2f6427.jpg",
+		"width": 330,
+		"height": 340
+	},
+	"/spaces/u-h-rahul.jpg": {
+		"url": "/uploads/u_h_rahul_ecb077b74b.jpg",
+		"width": 330,
+		"height": 440
+	},
+	"/spaces/u-h-spice.jpg": {
+		"url": "/uploads/u_h_spice_17e62c246a.jpg",
+		"width": 330,
+		"height": 340
+	},
+	"/spaces/v-crowdcam.jpg": {
+		"url": "/uploads/v_crowdcam_ea5c6ee73c.jpg",
+		"width": 600,
+		"height": 340
+	},
+	"/spaces/v-diaries.jpg": {
+		"url": "/uploads/v_diaries_531582ef5d.jpg",
+		"width": 600,
+		"height": 340
+	},
+	"/spaces/v-rookie.jpg": {
+		"url": "/uploads/v_rookie_7c7bcac526.jpg",
+		"width": 600,
+		"height": 340
+	},
+	"/splash/bg-green.png": {
+		"url": "/uploads/bg_green_8be1f60bb7.png",
+		"width": 2931,
+		"height": 2748
+	},
+	"/splash/bottle.png": {
+		"url": "/uploads/bottle_13fb44f2bd.png",
+		"width": 2571,
+		"height": 2410
+	},
+	"/splash/condensation.png": {
+		"url": "/uploads/condensation_6bb9d48788.png",
+		"width": 1703,
+		"height": 2747
+	},
+	"/splash/ice-cube-plain.png": {
+		"url": "/uploads/ice_cube_plain_5261efbec8.png",
+		"width": 258,
+		"height": 258
+	},
+	"/splash/ice-cube-shine-large.png": {
+		"url": "/uploads/ice_cube_shine_large_88e4e9b976.png",
+		"width": 321,
+		"height": 321
+	},
+	"/splash/ice-cube-shine-small.png": {
+		"url": "/uploads/ice_cube_shine_small_8895f46470.png",
+		"width": 141,
+		"height": 141
+	},
+	"/splash/icon-court-anywhere.png": {
+		"url": "/uploads/icon_court_anywhere_16cffe7ed5.png",
+		"width": 284,
+		"height": 284
+	},
+	"/splash/icon-gameprint.png": {
+		"url": "/uploads/icon_gameprint_db44e60006.png",
+		"width": 510,
+		"height": 328
+	},
+	"/splash/icon-musicology.png": {
+		"url": "/uploads/icon_musicology_b6f61e3be0.png",
+		"width": 412,
+		"height": 276
+	},
+	"/splash/icon-spicy-confessions.png": {
+		"url": "/uploads/icon_spicy_confessions_8900d2abbf.png",
+		"width": 326,
+		"height": 311
+	},
+	"/splash/icon-thand-rakh.png": {
+		"url": "/uploads/icon_thand_rakh_0a4abb3f0b.png",
+		"width": 377,
+		"height": 187
+	},
+	"/web/hero-bg.webp": {
+		"url": "/uploads/hero_bg_edbbee2039.webp",
+		"width": 1832,
+		"height": 2120
+	}
+}

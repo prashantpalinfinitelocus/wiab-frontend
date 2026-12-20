@@ -1,0 +1,517 @@
+@import "tailwindcss";
+
+:root {
+	--background: white;
+	--foreground: #0a0a0a;
+	/* Design frame sizes: 1rem = 10 design px at these sizes.
+	 * Figma MWeb frames are 390 × 844. There is no desktop design: on desktop
+	 * the mobile frame is shown as a centred column that fits the viewport
+	 * height (see html below). */
+	--size: 390;
+	--size-h: 844;
+}
+
+@theme inline {
+	--breakpoint-md: 700px;
+	/* Desktop web (Figma WIAB Web / Desktop flows, 1280 wide): full width, its own layouts. */
+	--breakpoint-lg: 1024px;
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+
+	/* Aktiv Grotesk (Figma's main face) is a licensed font: until its files
+	 * are added with next/font/local, it falls back to Hanken Grotesk. */
+	--font-sans: "Aktiv Grotesk", var(--font-hanken-grotesk), Arial, sans-serif;
+	--font-aktiv: "Aktiv Grotesk", var(--font-hanken-grotesk), Arial, sans-serif;
+	--font-hanken: var(--font-hanken-grotesk), Arial, sans-serif;
+
+	/* Brand colours (Figma variables). */
+	--color-green: #11a64b;
+	--color-green-nav: #00953b;
+	--color-green-deep: #06351a;
+	--color-mint: #c7e3d2;
+	--color-ink: #0a0a0a;
+	--color-ink-soft: #111111;
+	--color-muted: #5e5e5e;
+	--color-yellow: #ffe200;
+	--color-navy: #0b3b8c;
+	--color-pink: #ff4fa8;
+	--color-cyan: #24c4f0;
+	--color-legal: #e0e0e0;
+	--color-ink-warm: #16120f;
+	--color-ink-cool: #111827;
+	--color-sky-wash: #f1f9ff;
+	--color-dot: #d1d5db;
+	--color-azure: #1e6bff;
+	/* Profile (Figma 680:3279). */
+	--color-forest: #0b4a36;
+	--color-surface: #f3f7fa;
+	--color-mint-light: #e3f6ea;
+	--color-line: #dbe6ee;
+	--color-placeholder: #9aa7b0;
+	--color-disabled: #cccccc;
+	/* Home, Sports space (Figma 983:102278). */
+	--color-ice-blue: #cfe3ff;
+	/* Sports space card tint (Figma card/Sports, 6%). */
+	--color-court-orange: #ff7a1a;
+	/* Menu and menu pages (Figma 791:11874, 918:79763). */
+	--color-tile: #eef3f6;
+	--color-error: #e0242b;
+	--color-error-tint: #fce8e8;
+	--color-line-mint: #d6e9dc;
+	--color-sky-light: #eef7ff;
+	/* Login and sign up (Figma 791:6534). */
+	--color-auth-field: #f3f3f3;
+	--color-auth-field-locked: #f7f7f7;
+	--color-auth-otp-box: #f2f2f2;
+	--color-auth-red: #ff0000;
+	--color-auth-red-soft: #fd0202;
+	--color-auth-subtitle: #313131;
+	--color-auth-hint: #606060;
+	--color-auth-checkbox: #a3a3a3;
+	--color-auth-link: #003087;
+	--color-auth-face-border: rgba(235, 235, 235, 0.5);
+	/* Fresh Tap game (Figma 2646:117388). */
+	--color-game-sky: #70bfef;
+	--color-game-sky-deep: #3c9fe0;
+	/* Fresh Tap score: green gradient text (Figma 04 · Gameplay "score"). */
+	--color-score-top: #3ddb75;
+	--color-score-bottom: #079944;
+	--color-game-ice: #e4f4fd;
+	--color-game-score: #1a6bf0;
+	--color-game-green-dark: #0b7a37;
+	--color-game-red: #e2322b;
+	/* Fresh Tap How to play (Figma 2981:14186): rule titles, copy and the glass panel's sky end. */
+	--color-game-title: #008c45;
+	--color-game-copy: #0a3d2a;
+	--color-game-panel: #ddf3ff;
+	/* Fresh Tap pause (Figma 2981:12750): the frosted veil and the glass cards' sky end. */
+	--color-game-veil: #eaf6ff;
+	--color-game-card: #e4f4ff;
+	/* The result's best-today bar: its light end (Figma "best · beaten"). */
+	--color-game-best-end: #8ee26b;
+	/* Clear hai / Fresh hai redesign (Figma 2360:224760). */
+	--color-green-ink: #003d1f;
+	--color-green-tab: #0a7a3d;
+	--color-band-yellow: #ffe94a;
+	--color-dot-green: #00a651;
+	--color-hero-blue: #0433ab;
+	--color-fill-blue: #0a4fdb;
+	--color-zone-blue: #0081ff;
+	--color-zone-green: #12c35f;
+	/* Frosted glass pages (Figma 2026 refresh). */
+	--color-glass: #f0f8fc;
+	/* Shell glass (prototype final v1): the header bar is a dark green tint, the bottom nav a pale blue frost. */
+	--color-header-glass: #00160c;
+	--color-nav-glass: #e6f4ff;
+	--color-glass-panel: #e4f2fb;
+	--color-chip: #edf6ff;
+	--color-sky-wash: #e0f2fa;
+	--color-frost-blue: #70bfef;
+	--color-tag-yellow: #ffe84a;
+	--color-alert-red: #e0242b;
+	--color-green-bright: #12c25e;
+	--color-green-deeper: #058038;
+	--color-green-dark: #05592b;
+	--color-overlay-green: #001a14;
+	/* Chrome stream (Final flows 15 Dec 2026: Nav/Top 3541:4126, Nav/Bottom 3541:4547, Menu 3781:25131). */
+	--color-sprite-green: #01a951;
+	--color-sprite-yellow: #ffdf01;
+	--color-sprite-ink: #005222;
+	--color-sprite-blue: #2b78bc;
+	--color-sprite-rule: #99a0b3;
+	--color-frost-sky: #5aaae9;
+	--color-band-shade: #004d21;
+	--color-band-shade-low: #005c29;
+	/* Auth stream (02 Login and sign up, Dec 2026): white sheets on Sprite® yellow / green plates. */
+	--color-auth-ink: #005222;
+	--color-auth-green: #01a951;
+	--color-auth-error: #ee3837;
+	--color-auth-plate: #ffdf01;
+	--color-auth-box: #1c4a2e;
+	--color-auth-picker: #f3fafe;
+	--color-auth-edit: #128c40;
+}
+
+/* Home space backdrops (Figma MW/Home/Three spaces glass): night arena (Sports), lilac studio (Fashion). */
+@utility bg-arena {
+	background-image: linear-gradient(180deg, #06122b 0%, #123a78 42%, #3c82c8 72%, #d4ecff 100%);
+}
+
+@utility bg-studio {
+	background-image: linear-gradient(180deg, #ece5ff 0%, #f7f5ff 55%, #ddf1ff 100%);
+}
+
+/* Home, below the fold (Figma 956:91747): ticker, Every season, banners, It's that fresh. */
+/* Profile stream: Profile, Invite friends and My wins (Figma 3503:17988, 3815:338582). */
+@theme inline {
+	--color-profile-ink: #005222;
+	--color-profile-green: #01a951;
+	--color-profile-yellow: #ffdf01;
+	--color-profile-red: #ee3837;
+	--color-profile-sage: #99bfa6;
+}
+@theme inline {
+	--color-band-blue: #3a6fe0;
+	--color-ice-wash: #f5fbff;
+}
+
+/* Leaderboard stream (Figma 04b Leaderboard flow, 3757:18305); sprite-green/ink/yellow are in the Chrome block. */
+@theme inline {
+	--color-sprite-lime: #94c83f;
+	--color-live-red: #ee3837;
+}
+
+@theme {
+	/* MW/Home/Ticker: words scroll sideways; the track holds its words twice. */
+	--animate-ticker: ticker 40s linear infinite;
+
+	@keyframes ticker {
+		to {
+			transform: translateX(-50%);
+		}
+	}
+}
+
+/* Home stream (Figma 01 Homepage 3468:1208, Buy now 3625:255859, Fresh Beats v2 3669:300870). */
+@theme inline {
+	--color-sprite-green: #01a951;
+	--color-sprite-yellow: #ffdf01;
+	--color-sprite-ink: #005222;
+	--color-cue-blue: #2b78bc;
+	--color-tray-ice: #e0f2fa;
+}
+
+@theme {
+	/* Opening (A1 to A3): the bottle bursts up through the ice, the question lands, then the ticker and cue slide in. */
+	--animate-hero-burst: hero-burst 0.8s cubic-bezier(0.2, 0.9, 0.25, 1.12) both;
+	--animate-hero-land: hero-land 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.2) 0.8s both;
+	--animate-hero-rise: hero-rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 1.6s both;
+	--animate-twinkle: twinkle 2.4s ease-in-out infinite;
+	--animate-bob: bob 1.6s ease-in-out infinite;
+	--animate-fizz-pop: fizz-pop 0.2s ease-out forwards;
+	--animate-fizz-ring: fizz-ring 0.35s ease-out forwards;
+
+	@keyframes hero-burst {
+		0% {
+			translate: 0 24%;
+			scale: 0.94;
+			opacity: 0;
+		}
+		35% {
+			opacity: 1;
+		}
+		100% {
+			translate: 0 0;
+			scale: 1;
+			opacity: 1;
+		}
+	}
+	@keyframes hero-land {
+		0% {
+			scale: 1.5;
+			opacity: 0;
+			filter: blur(0.6rem) brightness(1.6);
+		}
+		60% {
+			opacity: 1;
+		}
+		100% {
+			scale: 1;
+			opacity: 1;
+			filter: none;
+		}
+	}
+	@keyframes hero-rise {
+		from {
+			translate: 0 4rem;
+			opacity: 0;
+		}
+		to {
+			translate: 0 0;
+			opacity: 1;
+		}
+	}
+	@keyframes twinkle {
+		0%,
+		100% {
+			opacity: 1;
+			scale: 1;
+		}
+		50% {
+			opacity: 0.45;
+			scale: 0.8;
+		}
+	}
+	@keyframes bob {
+		0%,
+		100% {
+			translate: 0 0;
+		}
+		50% {
+			translate: 0 0.5rem;
+		}
+	}
+	/* Fizz bubble pop (Figma 3557:4545, Idle → Popped, smart animate 200ms ease-out). */
+	@keyframes fizz-pop {
+		to {
+			scale: 1.35;
+			opacity: 0;
+		}
+	}
+	@keyframes fizz-ring {
+		from {
+			scale: 0.6;
+			opacity: 0.9;
+		}
+		to {
+			scale: 1.6;
+			opacity: 0;
+		}
+	}
+}
+
+@utility bg-ticker {
+	background-image: linear-gradient(180deg, #ddefff 0%, #d9f0e3 92.475%);
+}
+
+@utility bg-seasons {
+	background-image: linear-gradient(
+		157.33deg,
+		rgba(11, 131, 51, 0.16) 6.894%,
+		rgba(28, 208, 117, 0.16) 50.265%,
+		rgba(19, 149, 67, 0.16) 107.86%
+	);
+}
+
+@utility bg-fresh {
+	background-image: linear-gradient(180deg, #dcefff 0%, #e8f5ff 40%, #cfe9ff 100%);
+}
+
+/* Dev aid: outlines the element and everything inside it in yellow, to spot
+ * overflow/misalignment. Outline (not border) so it doesn't change layout.
+ * Usage: add `debug` to any element (or <body>). Remove before committing. */
+@utility debug {
+	outline: 1px solid yellow;
+	outline-offset: -1px;
+
+	& * {
+		outline: 1px solid yellow;
+		outline-offset: -1px;
+	}
+}
+
+html {
+	font-size: clamp(5px, 20px, 10 * 100vw / var(--size));
+}
+
+/* Desktop (no desktop design): size the mobile frame to the viewport height.
+ * svh on purpose (layouts use dvh): this sets the rem, so with dvh every
+ * size on the page would jump when a tablet's browser toolbar shows/hides. */
+@media (min-width: 700px) {
+	html {
+		font-size: clamp(5px, 20px, 10 * 100svh / var(--size-h));
+	}
+}
+
+/* Desktop web (Figma WIAB Web / Desktop flows): the frames are 1280 wide and keep the mobile components' sizes, so
+ * 1rem = 10px at 1280, scaling with the window (8px at 1024, capped at 1440). The game has no desktop design: it
+ * keeps the mobile frame sized to the window's height. */
+@media (min-width: 1024px) {
+	html {
+		font-size: clamp(8px, 100vw / 128, 11.25px);
+	}
+	html:has(.mobile-frame) {
+		font-size: clamp(5px, 20px, 10 * 100svh / var(--size-h));
+	}
+	body:has(.mobile-frame) {
+		max-width: 39rem;
+		box-shadow: 0 0 4rem rgba(0, 0, 0, 0.12);
+	}
+}
+
+/* No sideways rubber-band on iOS Safari. */
+/* The page never scrolls or rubber-bands; only content areas scroll. */
+html,
+body {
+	overscroll-behavior: none;
+}
+
+body {
+	background: var(--background);
+	color: var(--foreground);
+	font-family: var(--font-sans);
+}
+
+/* Fresh Tap backdrop: the frame's radial white-to-sky gradient. */
+@utility bg-game {
+	background-image: radial-gradient(120% 80% at 50% 60%, #ffffff 0%, #b9e0f7 38%, #70bfef 100%);
+}
+
+/* Fresh Tap rule strip: wet green glass (Figma "Rule strip"). */
+@utility bg-rule-strip {
+	background-image: radial-gradient(140% 120% at 20% 0%, #4fd27f 0%, #17a84f 45%, #0b8a3c 100%);
+}
+
+/* Fresh Tap bonus card: the Sprite can's gold. */
+@utility bg-game-bonus {
+	background-image: radial-gradient(140% 120% at 20% 0%, #ffd84a 0%, #f5a300 55%, #d97a00 100%);
+}
+
+/* The card's countdown ring empties over the card pause (--d). */
+@keyframes game-ring {
+	from {
+		stroke-dashoffset: 0;
+	}
+	to {
+		stroke-dashoffset: 628;
+	}
+}
+
+/* Gravity flip and wrong tap: a brief flash, well under 3 a second (mechanics G-10). */
+@keyframes game-flash {
+	from {
+		opacity: 0.55;
+	}
+	to {
+		opacity: 0;
+	}
+}
+
+/* Lane tutorial: the demo bubble rises in the named lane and a finger taps it. */
+@keyframes game-demo-rise {
+	from {
+		transform: translateY(9rem);
+	}
+	to {
+		transform: translateY(0);
+	}
+}
+
+@keyframes game-pop {
+	to {
+		transform: scale(1.35);
+		opacity: 0;
+	}
+}
+
+@keyframes game-float-up {
+	0% {
+		transform: translateY(0) scale(0.8);
+		opacity: 0;
+	}
+	15% {
+		transform: translateY(-0.6rem) scale(1.05);
+		opacity: 1;
+	}
+	100% {
+		transform: translateY(-4rem) scale(1);
+		opacity: 0;
+	}
+}
+
+@keyframes game-shake {
+	0%,
+	100% {
+		translate: 0 0;
+	}
+	25% {
+		translate: -0.6rem 0;
+	}
+	75% {
+		translate: 0.6rem 0;
+	}
+}
+
+@keyframes game-burst {
+	0% {
+		transform: scale(0.6);
+		opacity: 0;
+	}
+	20% {
+		transform: scale(1.05);
+		opacity: 1;
+	}
+	80% {
+		opacity: 1;
+	}
+	100% {
+		transform: scale(1);
+		opacity: 0;
+	}
+}
+
+/* Rule intro (Figma 03 · New rule): fades in, the ring springs in, the chip drops in each second, the ribbon
+ * sweeps in from the left, sticker bubbles drift, and it all dissolves into play (0.3 s, ease out). */
+@keyframes game-fade-in {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes game-dissolve {
+	to {
+		opacity: 0;
+	}
+}
+
+@keyframes game-ring-in {
+	from {
+		transform: scale(0.6);
+		opacity: 0;
+	}
+}
+
+@keyframes game-chip-in {
+	from {
+		transform: translateY(-0.8rem) scale(0.9);
+		opacity: 0;
+	}
+}
+
+@keyframes game-ribbon-in {
+	from {
+		transform: translateX(-110%) rotate(-3deg);
+	}
+}
+
+@keyframes game-drift {
+	0%,
+	100% {
+		translate: 0 0;
+	}
+	50% {
+		translate: 0 -1.2rem;
+	}
+}
+
+@keyframes game-spin {
+	to {
+		rotate: 360deg;
+	}
+}
+
+/* Page padding clear of the floating shell: the glass header (5.72rem + 1.2rem air) and the bottom nav (6.4rem). */
+@utility pt-header {
+	padding-top: 6.92rem;
+}
+
+@utility pb-nav {
+	padding-bottom: 7.2rem;
+}
+
+/* Frosted glass: a row of a glass list, a glass card and a glass pill button (Figma V1/Button). */
+@utility glass-row {
+	background-color: rgb(240 248 252 / 0.62);
+	backdrop-filter: blur(3.2rem);
+}
+@utility glass-card {
+	background-image: linear-gradient(135deg, rgb(255 255 255 / 0.7), rgb(224 242 250 / 0.5));
+	backdrop-filter: blur(3.2rem);
+	box-shadow:
+		0 0.6rem 1.6rem -0.6rem rgb(31 77 153 / 0.08),
+		inset 0 0.1rem 0 rgb(255 255 255 / 0.9),
+		inset 0 0 0 0.1rem rgb(255 255 255 / 0.5);
+}
+@utility glass-shadow {
+	box-shadow: 0 1.2rem 3.2rem -0.6rem rgb(31 77 153 / 0.1);
+}

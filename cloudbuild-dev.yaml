@@ -1,0 +1,53 @@
+# WIAB frontend, Dev. Runs on pushes to the dev branch.
+# Build image -> push to Artifact Registry -> deploy to the existing Cloud Run service.
+# API_BASE_URL is read at runtime (server-only); NEXT_PUBLIC_APP_ENV is baked into the build.
+substitutions:
+  _REGION: asia-northeast1
+  _REPO_NAME: tccc-wia-dev-cloud-build-repo
+  _SERVICE: tccc-wia-dev-cloudrun-frontend
+  _SERVICE_ACCOUNT: tccc-wia-dev-cloudrun-sa
+  _WORKER_POOL: tccc-wia-dev-private-workerpool
+  _API_BASE_URL: https://tccc-wia-dev-cloudrun-backend-834382591568.asia-northeast1.run.app/backend/api/v1
+
+steps:
+  - id: build-image
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        IMG=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO_NAME}/${_SERVICE}
+        docker pull $$IMG:latest || true
+        docker build --build-arg NEXT_PUBLIC_APP_ENV=development --cache-from $$IMG:latest -t $$IMG:$SHORT_SHA -t $$IMG:latest .
+        docker push $$IMG:$SHORT_SHA
+        docker push $$IMG:latest
+
+  - id: deploy-cloudrun
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - ${_SERVICE}
+      - --image=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO_NAME}/${_SERVICE}:$SHORT_SHA
+      - --region=${_REGION}
+      - --port=8080
+      - --execution-environment=gen2
+      - --min-instances=1
+      - --max-instances=3
+      - --concurrency=80
+      - --timeout=60
+      - --cpu=1
+      - --memory=512Mi
+      - --service-account=${_SERVICE_ACCOUNT}@$PROJECT_ID.iam.gserviceaccount.com
+      - --set-env-vars=API_BASE_URL=${_API_BASE_URL},COOKIE_SECURE=true
+
+images:
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO_NAME}/${_SERVICE}:$SHORT_SHA
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO_NAME}/${_SERVICE}:latest
+
+timeout: 1800s
+options:
+  logging: CLOUD_LOGGING_ONLY
+  pool:
+    name: projects/$PROJECT_ID/locations/${_REGION}/workerPools/${_WORKER_POOL}

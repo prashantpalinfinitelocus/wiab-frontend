@@ -1,0 +1,25 @@
+# WIAB web on one host next to the API. Joins the API's compose network so it reaches it by container name.
+#   docker compose up -d --build
+name: wiab-web
+services:
+  web:
+    container_name: wiab-web
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_APP_ENV: ${NEXT_PUBLIC_APP_ENV:-development}
+        NEXT_PUBLIC_RECAPTCHA_SITE_KEY: ${NEXT_PUBLIC_RECAPTCHA_SITE_KEY:-}
+    restart: unless-stopped
+    environment:
+      API_BASE_URL: ${API_BASE_URL:-http://wiab-api:8080/backend/api/v1}
+      # No TLS on the test server; browsers drop Secure cookies on plain http.
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      CLIENT_IP_HEADER: ${CLIENT_IP_HEADER:-X-Client-IP}
+    ports:
+      - "${WEB_PORT:-8131}:8080"
+    networks:
+      - backend
+networks:
+  backend:
+    name: ${BACKEND_NETWORK:-wiab-be_default}
+    external: true
