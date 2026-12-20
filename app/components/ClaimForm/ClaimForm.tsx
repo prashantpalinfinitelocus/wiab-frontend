@@ -167,7 +167,7 @@ const ClaimForm = ({ award, mobile, name = "", email = "", className }: ClaimFor
 		<div className={cn("flex min-w-0 flex-col gap-[0.6rem]", opts.className)}>
 			<div className={cn(box, errors[key] && "border-profile-red focus-within:border-profile-red")}>
 				<input
-					aria-label={placeholder.replace("*", "")}
+					aria-label={placeholder.replaceAll("*", "")}
 					value={values[key]}
 					onChange={set(key)}
 					placeholder={placeholder}

@@ -45,10 +45,12 @@ const LegalDocument = ({ title, meta, heading, html, clauses }: LegalDocumentPro
 					{heading}
 				</Heading>
 			)}
+			{/* nosemgrep: typescript.react.security.audit.react-dangerouslysetinnerhtml.react-dangerouslysetinnerhtml -- html and clauses are the static legal text in app/content/legal.ts, never user input */}
 			{html && <div className={prose} dangerouslySetInnerHTML={{ __html: html }} />}
 			{clauses && (
 				<ol className={cn(prose, "list-decimal gap-[2rem] pl-[1.8rem] marker:font-bold marker:text-sprite-ink")}>
 					{clauses.map((clause, i) => (
+						// nosemgrep: typescript.react.security.audit.react-dangerouslysetinnerhtml.react-dangerouslysetinnerhtml -- static legal text
 						<li key={i} className="pl-[0.2rem] [&>p]:mt-[0.8rem]" dangerouslySetInnerHTML={{ __html: clause }} />
 					))}
 				</ol>
